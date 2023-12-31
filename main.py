@@ -6,7 +6,29 @@ import numpy as np
 import torch as T 
 import torch.nn.functional as F
 import torch.utils.data as D
+from typing import Callable, List
 
+
+# Dataset 
+class ElectropherogramDataset(Dataset):
+    def __init__(self, annotations_file, img_dir, transform=None, target_transform=None):
+        self.labels = pd.read_csv(annotations_file)
+        self.directory = img_dir
+        self.transform = transform
+        self.target_transform = target_transform
+
+    def __len__(self):
+        return len(self.img_labels)
+
+    def __getitem__(self, idx):
+        img_path = os.path.join(self.img_dir, self.img_labels.iloc[idx, 0])
+        image = read_image(img_path)
+        label = self.img_labels.iloc[idx, 1]
+        if self.transform:
+            image = self.transform(image)
+        if self.target_transform:
+            label = self.target_transform(label)
+        return image, label
 
 # Preprocessing
 def load() -> np.ndarray:
@@ -16,7 +38,7 @@ def split(L: int) -> np.ndarray:
     pass
 
 # Feature Extraction Stage
-class FeatureExtractionStage(T.nn.module):
+class FeatureExtractionStage(T.nn.Module):
     def __init__(self):
         super(FeatureExtractionStage, self).__init__()
 
@@ -51,12 +73,12 @@ class FeatureExtractionStage(T.nn.module):
 
         U_i = _X_1 + _X_2
 
-        F_i = F.flatten(U_i)
+        F_i = T.flatten(U_i)
 
         return F_i, U_i
 
 # Context Detection Stage
-class ContextDetectionStage(T.nn.module):
+class ContextDetectionStage(T.nn.Module):
     def __init__(self, num_windows: int):
         super(ContextDetectionStage, self).__init__()
         self.lstm_1 = T.nn.LSTM(num_windows, 100, 2, bidirectional=True)
@@ -70,7 +92,7 @@ class ContextDetectionStage(T.nn.module):
 
 
 # Prediction Refinement Stage
-class PredictionRefinementStage(T.nn.module):
+class PredictionRefinementStage(T.nn.Module):
     def __init__(self, num_classes: int): 
         super(PredictionRefinementStage, self).__init__()
         
@@ -90,7 +112,7 @@ class PredictionRefinementStage(T.nn.module):
 
 
 # PrecTime Dense Timeseries Segmentation Architecture
-class PrecTime(T.nn.module):
+class PrecTime(T.nn.Module):
     def __init__(self, num_classes: int, num_windows: int,  learning_rate: int, weight_decay: int, checkpoint_file: str):
         super(PrecTime, self).__init__()
         
@@ -133,26 +155,43 @@ class Result():
         self.loss_2_history = loss_2_history
 
 
-def train(model: PrecTime, batch_size: int, stop_early: Callable[List]) -> Result:
+def train(
+        model: PrecTime, 
+        batch_size: int, 
+        num_epochs: int, 
+        stop_early: Callable[[List], bool],
+        ) -> Result:
+
+
     result = Result([], [])
     data_loader = D.DataLoader() 
 
     for epoch in range(num_epochs):
         if stop_early(result.loss_2_history): return result
-        pass
+
+        
+        
+        
+
+    return result
 
 
 def stop_early(loss_history: List) -> bool:
+    return True
 
 
 
-# Instantiate Model
-num_classes = 4
-num_windows = sample_length // 100 
-learning_rate = 3e-4
-weight_decay = 0.001
+if __name__ == "__main__":
+    # Instantiate Model # WARNING: temporary values
+    num_classes = 4
+    sample_length = 8000
+    num_windows = sample_length // 100 
+    learning_rate = 3e-4
+    weight_decay = 0.001
 
-model = PrecTime(num_classes, num_windows, learning_rate, weight_decay, "temp")
-loss_function = T.nn.CrossEntropyLoss()
+    model = PrecTime(num_classes, num_windows, learning_rate, weight_decay, "temp")
+    loss_function = T.nn.CrossEntropyLoss()
+
+
 
 
