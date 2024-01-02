@@ -1,0 +1,7641 @@
+[
+  {
+    "A01": [
+      {
+        "end": 2740,
+        "start": 2719,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2860,
+        "start": 2833,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2680,
+        "start": 2659,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2713,
+        "start": 2688,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2819,
+        "start": 2781,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2649,
+        "start": 2624,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/A03.csv",
+    "A04": [
+      {
+        "end": 2641,
+        "start": 2609,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2722,
+        "start": 2704,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A05": [
+      {
+        "end": 2677,
+        "start": 2650,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2732,
+        "start": 2712,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "end": 2614,
+        "start": 2590,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2665,
+        "start": 2644,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A07": [
+      {
+        "end": 2593,
+        "start": 2573,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2646,
+        "start": 2629,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A08": [
+      {
+        "end": 2622,
+        "start": 2599,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2566,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/A09.csv",
+    "A10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/A10.csv",
+    "A11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/A11.csv",
+    "A12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/A12.csv",
+    "B01": [
+      {
+        "end": 2766,
+        "start": 2745,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2889,
+        "start": 2845,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2712,
+        "start": 2678,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B02": [
+      {
+        "end": 2738,
+        "start": 2711,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2825,
+        "start": 2810,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2848,
+        "start": 2831,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2673,
+        "start": 2650,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B03.csv",
+    "B04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B04.csv",
+    "B05": [
+      {
+        "end": 2723,
+        "start": 2703,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2825,
+        "start": 2796,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2668,
+        "start": 2639,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B06.csv",
+    "B07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B07.csv",
+    "B08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B08.csv",
+    "B09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B09.csv",
+    "B10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B10.csv",
+    "B11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B11.csv",
+    "B12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/B12.csv",
+    "C01": [
+      {
+        "end": 2736,
+        "start": 2711,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2808,
+        "start": 2771,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2672,
+        "start": 2643,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C02": [
+      {
+        "end": 2742,
+        "start": 2705,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2635,
+        "start": 2610,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2585,
+        "start": 2554,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C03.csv",
+    "C04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C04.csv",
+    "C05": [
+      {
+        "end": 2792,
+        "start": 2754,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2690,
+        "start": 2666,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2634,
+        "start": 2606,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C06.csv",
+    "C07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C07.csv",
+    "C08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C08.csv",
+    "C09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C09.csv",
+    "C10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C10.csv",
+    "C11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C11.csv",
+    "C12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/C12.csv",
+    "D01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D01.csv",
+    "D02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D02.csv",
+    "D03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D03.csv",
+    "D04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D04.csv",
+    "D05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D05.csv",
+    "D06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D06.csv",
+    "D07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D07.csv",
+    "D08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D08.csv",
+    "D09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D09.csv",
+    "D10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D10.csv",
+    "D11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D11.csv",
+    "D12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/D12.csv",
+    "E01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E01.csv",
+    "E02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E02.csv",
+    "E03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E03.csv",
+    "E04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E04.csv",
+    "E05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E05.csv",
+    "E06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E06.csv",
+    "E07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E07.csv",
+    "E08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E08.csv",
+    "E09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E09.csv",
+    "E10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E10.csv",
+    "E11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E11.csv",
+    "E12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/E12.csv",
+    "F01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F01.csv",
+    "F02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F02.csv",
+    "F03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F03.csv",
+    "F04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F04.csv",
+    "F05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F05.csv",
+    "F06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F06.csv",
+    "F07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F07.csv",
+    "F08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F08.csv",
+    "F09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F09.csv",
+    "F10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F10.csv",
+    "F11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F11.csv",
+    "F12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/F12.csv",
+    "G01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G01.csv",
+    "G02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G02.csv",
+    "G03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G03.csv",
+    "G04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G04.csv",
+    "G05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G05.csv",
+    "G06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G06.csv",
+    "G07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G07.csv",
+    "G08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G08.csv",
+    "G09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G09.csv",
+    "G10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G10.csv",
+    "G11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G11.csv",
+    "G12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/G12.csv",
+    "H01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H01.csv",
+    "H02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H02.csv",
+    "H03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H03.csv",
+    "H04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H04.csv",
+    "H05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H05.csv",
+    "H06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H06.csv",
+    "H07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H07.csv",
+    "H08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H08.csv",
+    "H09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H09.csv",
+    "H10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H10.csv",
+    "H11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H11.csv",
+    "H12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/7b29db2e-837a-4748-bfd9-b3039cb8285a\/H12.csv",
+    "id": 231,
+    "annotator": 1,
+    "annotation_id": 165,
+    "created_at": "2023-08-23T10:48:28.564706Z",
+    "updated_at": "2023-09-07T11:03:42.813667Z",
+    "lead_time": 558.6
+  },
+  {
+    "A01": [
+      {
+        "end": 2682,
+        "start": 2657,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2744,
+        "start": 2719,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2860,
+        "start": 2831,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2651,
+        "start": 2626,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2709,
+        "start": 2688,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2816,
+        "start": 2781,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/A03.csv",
+    "A04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/A04.csv",
+    "A05": [
+      {
+        "end": 2733,
+        "start": 2711,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2854,
+        "start": 2823,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2674,
+        "start": 2651,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "end": 2670,
+        "start": 2646,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2777,
+        "start": 2739,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2613,
+        "start": 2588,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A07": [
+      {
+        "end": 2651,
+        "start": 2623,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2770,
+        "start": 2738,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2595,
+        "start": 2571,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A08": [
+      {
+        "end": 2622,
+        "start": 2600,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2568,
+        "start": 2541,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A09": [
+      {
+        "end": 2609,
+        "start": 2589,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2562,
+        "start": 2537,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A10": [
+      {
+        "end": 2351,
+        "start": 2331,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2396,
+        "start": 2380,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/A11.csv",
+    "A12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/A12.csv",
+    "B01": [
+      {
+        "end": 2703,
+        "start": 2680,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2771,
+        "start": 2744,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2879,
+        "start": 2845,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B02": [
+      {
+        "end": 2678,
+        "start": 2653,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2730,
+        "start": 2713,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2848,
+        "start": 2827,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B03.csv",
+    "B04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B04.csv",
+    "B05": [
+      {
+        "end": 2666,
+        "start": 2643,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2717,
+        "start": 2697,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2825,
+        "start": 2805,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B06.csv",
+    "B07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B07.csv",
+    "B08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B08.csv",
+    "B09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B09.csv",
+    "B10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B10.csv",
+    "B11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B11.csv",
+    "B12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/B12.csv",
+    "C01": [
+      {
+        "end": 2671,
+        "start": 2650,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2732,
+        "start": 2712,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2813,
+        "start": 2773,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C02": [
+      {
+        "end": 2581,
+        "start": 2552,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2634,
+        "start": 2616,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2739,
+        "start": 2708,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C03.csv",
+    "C04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C04.csv",
+    "C05": [
+      {
+        "end": 2783,
+        "start": 2759,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2685,
+        "start": 2665,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2633,
+        "start": 2607,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C06.csv",
+    "C07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C07.csv",
+    "C08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C08.csv",
+    "C09": [
+      {
+        "end": 2446,
+        "start": 2429,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2491,
+        "start": 2476,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C10.csv",
+    "C11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C11.csv",
+    "C12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/C12.csv",
+    "D01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D01.csv",
+    "D02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D02.csv",
+    "D03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D03.csv",
+    "D04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D04.csv",
+    "D05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D05.csv",
+    "D06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D06.csv",
+    "D07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D07.csv",
+    "D08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D08.csv",
+    "D09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D09.csv",
+    "D10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D10.csv",
+    "D11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D11.csv",
+    "D12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/D12.csv",
+    "E01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E01.csv",
+    "E02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E02.csv",
+    "E03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E03.csv",
+    "E04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E04.csv",
+    "E05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E05.csv",
+    "E06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E06.csv",
+    "E07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E07.csv",
+    "E08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E08.csv",
+    "E09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E09.csv",
+    "E10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E10.csv",
+    "E11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E11.csv",
+    "E12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/E12.csv",
+    "F01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F01.csv",
+    "F02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F02.csv",
+    "F03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F03.csv",
+    "F04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F04.csv",
+    "F05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F05.csv",
+    "F06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F06.csv",
+    "F07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F07.csv",
+    "F08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F08.csv",
+    "F09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F09.csv",
+    "F10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F10.csv",
+    "F11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F11.csv",
+    "F12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/F12.csv",
+    "G01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G01.csv",
+    "G02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G02.csv",
+    "G03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G03.csv",
+    "G04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G04.csv",
+    "G05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G05.csv",
+    "G06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G06.csv",
+    "G07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G07.csv",
+    "G08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G08.csv",
+    "G09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G09.csv",
+    "G10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G10.csv",
+    "G11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G11.csv",
+    "G12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/G12.csv",
+    "H01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H01.csv",
+    "H02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H02.csv",
+    "H03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H03.csv",
+    "H04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H04.csv",
+    "H05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H05.csv",
+    "H06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H06.csv",
+    "H07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H07.csv",
+    "H08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H08.csv",
+    "H09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H09.csv",
+    "H10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H10.csv",
+    "H11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H11.csv",
+    "H12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e9d5fa90-7892-4761-bed9-bd993c5c042a\/H12.csv",
+    "id": 232,
+    "annotator": 1,
+    "annotation_id": 166,
+    "created_at": "2023-08-23T11:28:59.271844Z",
+    "updated_at": "2023-09-07T09:26:40.881034Z",
+    "lead_time": 2661.467
+  },
+  {
+    "A01": [
+      {
+        "end": 2635,
+        "start": 2608,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2687,
+        "start": 2669,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2805,
+        "start": 2769,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2608,
+        "start": 2579,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2660,
+        "start": 2642,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2775,
+        "start": 2733,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A03.csv",
+    "A04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A04.csv",
+    "A05": [
+      {
+        "end": 2558,
+        "start": 2532,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2608,
+        "start": 2590,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2726,
+        "start": 2692,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "end": 2526,
+        "start": 2500,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2576,
+        "start": 2553,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2800,
+        "start": 2780,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A07": [
+      {
+        "end": 2494,
+        "start": 2473,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2543,
+        "start": 2525,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A08.csv",
+    "A09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A09.csv",
+    "A10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A10.csv",
+    "A11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A11.csv",
+    "A12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/A12.csv",
+    "B01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B01.csv",
+    "B02": [
+      {
+        "end": 2662,
+        "start": 2630,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2569,
+        "start": 2546,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2509,
+        "start": 2486,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B03": [
+      {
+        "end": 2748,
+        "start": 2719,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2693,
+        "start": 2672,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2620,
+        "start": 2589,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B04.csv",
+    "B05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B05.csv",
+    "B06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B06.csv",
+    "B07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B07.csv",
+    "B08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B08.csv",
+    "B09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B09.csv",
+    "B10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B10.csv",
+    "B11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B11.csv",
+    "B12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/B12.csv",
+    "C01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C01.csv",
+    "C02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C02.csv",
+    "C03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C03.csv",
+    "C04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C04.csv",
+    "C05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C05.csv",
+    "C06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C06.csv",
+    "C07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C07.csv",
+    "C08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C08.csv",
+    "C09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C09.csv",
+    "C10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C10.csv",
+    "C11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C11.csv",
+    "C12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/C12.csv",
+    "D01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D01.csv",
+    "D02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D02.csv",
+    "D03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D03.csv",
+    "D04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D04.csv",
+    "D05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D05.csv",
+    "D06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D06.csv",
+    "D07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D07.csv",
+    "D08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D08.csv",
+    "D09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D09.csv",
+    "D10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D10.csv",
+    "D11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D11.csv",
+    "D12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/D12.csv",
+    "E01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E01.csv",
+    "E02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E02.csv",
+    "E03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E03.csv",
+    "E04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E04.csv",
+    "E05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E05.csv",
+    "E06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E06.csv",
+    "E07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E07.csv",
+    "E08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E08.csv",
+    "E09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E09.csv",
+    "E10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E10.csv",
+    "E11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E11.csv",
+    "E12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/E12.csv",
+    "F01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F01.csv",
+    "F02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F02.csv",
+    "F03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F03.csv",
+    "F04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F04.csv",
+    "F05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F05.csv",
+    "F06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F06.csv",
+    "F07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F07.csv",
+    "F08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F08.csv",
+    "F09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F09.csv",
+    "F10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F10.csv",
+    "F11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F11.csv",
+    "F12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/F12.csv",
+    "G01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G01.csv",
+    "G02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G02.csv",
+    "G03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G03.csv",
+    "G04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G04.csv",
+    "G05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G05.csv",
+    "G06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G06.csv",
+    "G07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G07.csv",
+    "G08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G08.csv",
+    "G09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G09.csv",
+    "G10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G10.csv",
+    "G11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G11.csv",
+    "G12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/G12.csv",
+    "H01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H01.csv",
+    "H02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H02.csv",
+    "H03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H03.csv",
+    "H04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H04.csv",
+    "H05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H05.csv",
+    "H06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H06.csv",
+    "H07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H07.csv",
+    "H08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H08.csv",
+    "H09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H09.csv",
+    "H10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H10.csv",
+    "H11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H11.csv",
+    "H12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/e61b8f2a-1022-4038-919a-68b4850b2b30\/H12.csv",
+    "id": 233,
+    "annotator": 1,
+    "annotation_id": 167,
+    "created_at": "2023-08-23T11:53:09.231853Z",
+    "updated_at": "2023-08-23T13:44:45.372950Z",
+    "lead_time": 8118.504
+  },
+  {
+    "A01": [
+      {
+        "end": 2740,
+        "start": 2718,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2865,
+        "start": 2830,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2680,
+        "start": 2657,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2799,
+        "start": 2780,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2817,
+        "start": 2797,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2712,
+        "start": 2685,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2651,
+        "start": 2622,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A03": [
+      {
+        "end": 2830,
+        "start": 2791,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2871,
+        "start": 2842,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2731,
+        "start": 2716,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2711,
+        "start": 2664,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A04.csv",
+    "A05": [
+      {
+        "end": 2857,
+        "start": 2821,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2732,
+        "start": 2712,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2678,
+        "start": 2651,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A06.csv",
+    "A07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A07.csv",
+    "A08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A08.csv",
+    "A09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A09.csv",
+    "A10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A10.csv",
+    "A11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A11.csv",
+    "A12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/A12.csv",
+    "B01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B01.csv",
+    "B02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B02.csv",
+    "B03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B03.csv",
+    "B04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B04.csv",
+    "B05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B05.csv",
+    "B06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B06.csv",
+    "B07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B07.csv",
+    "B08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B08.csv",
+    "B09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B09.csv",
+    "B10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B10.csv",
+    "B11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B11.csv",
+    "B12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/B12.csv",
+    "C01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C01.csv",
+    "C02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C02.csv",
+    "C03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C03.csv",
+    "C04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C04.csv",
+    "C05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C05.csv",
+    "C06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C06.csv",
+    "C07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C07.csv",
+    "C08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C08.csv",
+    "C09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C09.csv",
+    "C10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C10.csv",
+    "C11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C11.csv",
+    "C12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/C12.csv",
+    "D01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D01.csv",
+    "D02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D02.csv",
+    "D03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D03.csv",
+    "D04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D04.csv",
+    "D05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D05.csv",
+    "D06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D06.csv",
+    "D07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D07.csv",
+    "D08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D08.csv",
+    "D09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D09.csv",
+    "D10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D10.csv",
+    "D11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D11.csv",
+    "D12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/D12.csv",
+    "E01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E01.csv",
+    "E02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E02.csv",
+    "E03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E03.csv",
+    "E04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E04.csv",
+    "E05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E05.csv",
+    "E06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E06.csv",
+    "E07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E07.csv",
+    "E08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E08.csv",
+    "E09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E09.csv",
+    "E10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E10.csv",
+    "E11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E11.csv",
+    "E12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/E12.csv",
+    "F01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F01.csv",
+    "F02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F02.csv",
+    "F03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F03.csv",
+    "F04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F04.csv",
+    "F05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F05.csv",
+    "F06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F06.csv",
+    "F07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F07.csv",
+    "F08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F08.csv",
+    "F09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F09.csv",
+    "F10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F10.csv",
+    "F11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F11.csv",
+    "F12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/F12.csv",
+    "G01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G01.csv",
+    "G02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G02.csv",
+    "G03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G03.csv",
+    "G04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G04.csv",
+    "G05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G05.csv",
+    "G06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G06.csv",
+    "G07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G07.csv",
+    "G08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G08.csv",
+    "G09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G09.csv",
+    "G10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G10.csv",
+    "G11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G11.csv",
+    "G12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/G12.csv",
+    "H01": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H01.csv",
+    "H02": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H02.csv",
+    "H03": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H03.csv",
+    "H04": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H04.csv",
+    "H05": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H05.csv",
+    "H06": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H06.csv",
+    "H07": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H07.csv",
+    "H08": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H08.csv",
+    "H09": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H09.csv",
+    "H10": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H10.csv",
+    "H11": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H11.csv",
+    "H12": "https:\/\/labelstudiofiles.blob.core.windows.net\/csv\/0cde5576-3a6f-4a0d-83a0-78fd777523de\/25cbb110-c206-4059-824e-cc98ff2804c2\/H12.csv",
+    "id": 240,
+    "annotator": 1,
+    "annotation_id": 185,
+    "created_at": "2023-09-07T09:24:03.696855Z",
+    "updated_at": "2023-09-07T09:24:03.696873Z",
+    "lead_time": 163.651
+  },
+  {
+    "A01": [
+      {
+        "end": 2584,
+        "start": 2541,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2709,
+        "start": 2672,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2856,
+        "start": 2827,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2822,
+        "start": 2796,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 1968,
+        "start": 1922,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2404,
+        "start": 2364,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2532,
+        "start": 2498,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2659,
+        "start": 2595,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 1881,
+        "start": 1848,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A03": [
+      {
+        "end": 2553,
+        "start": 2517,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2624,
+        "start": 2591,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2721,
+        "start": 2691,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2754,
+        "start": 2725,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 1960,
+        "start": 1914,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A04": [
+      {
+        "end": 1934,
+        "start": 1894,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2506,
+        "start": 2469,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2610,
+        "start": 2573,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2722,
+        "start": 2703,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2773,
+        "start": 2751,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A05": [
+      {
+        "end": 2543,
+        "start": 2495,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2661,
+        "start": 2622,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 1949,
+        "start": 1907,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "end": 2453,
+        "start": 2417,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2574,
+        "start": 2532,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 1894,
+        "start": 1846,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A07": [
+      {
+        "end": 2431,
+        "start": 2392,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2537,
+        "start": 2502,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 1883,
+        "start": 1848,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A08": [
+      {
+        "end": 2399,
+        "start": 2356,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2517,
+        "start": 2484,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 1880,
+        "start": 1837,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "A09": [
+      {
+        "end": 1848,
+        "start": 1806,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2322,
+        "start": 2288,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2419,
+        "start": 2386,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A10": [
+      {
+        "end": 1771,
+        "start": 1725,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2183,
+        "start": 2159,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2262,
+        "start": 2237,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A11": [
+      {
+        "end": 1998,
+        "start": 1961,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2595,
+        "start": 2557,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2702,
+        "start": 2670,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "A12": [
+      {
+        "end": 1973,
+        "start": 1930,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2575,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2687,
+        "start": 2658,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B01": [
+      {
+        "end": 2428,
+        "start": 2389,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2553,
+        "start": 2523,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2681,
+        "start": 2653,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2650,
+        "start": 2624,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 1894,
+        "start": 1857,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "B02": [
+      {
+        "end": 2776,
+        "start": 2745,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2809,
+        "start": 2776,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2681,
+        "start": 2642,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2553,
+        "start": 2509,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 1957,
+        "start": 1907,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      }
+    ],
+    "B03": [
+      {
+        "end": 1891,
+        "start": 1849,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2465,
+        "start": 2411,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2572,
+        "start": 2535,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2677,
+        "start": 2646,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2712,
+        "start": 2683,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B04": [
+      {
+        "end": 1858,
+        "start": 1817,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2439,
+        "start": 2398,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2487,
+        "start": 2452,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2599,
+        "start": 2550,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B05": [
+      {
+        "end": 1918,
+        "start": 1876,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2530,
+        "start": 2481,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2643,
+        "start": 2601,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2782,
+        "start": 2716,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B06": [
+      {
+        "end": 1890,
+        "start": 1845,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2494,
+        "start": 2455,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2598,
+        "start": 2559,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B07": [
+      {
+        "end": 1900,
+        "start": 1857,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2461,
+        "start": 2414,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2566,
+        "start": 2527,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B08": [
+      {
+        "end": 1878,
+        "start": 1837,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2449,
+        "start": 2398,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2545,
+        "start": 2495,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B09": [
+      {
+        "end": 1776,
+        "start": 1738,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2205,
+        "start": 2178,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2316,
+        "start": 2282,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B10": [
+      {
+        "end": 1809,
+        "start": 1766,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2247,
+        "start": 2210,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2356,
+        "start": 2321,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B11": [
+      {
+        "end": 1985,
+        "start": 1936,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2688,
+        "start": 2667,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2575,
+        "start": 2539,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "B12": [
+      {
+        "end": 1954,
+        "start": 1910,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2568,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2686,
+        "start": 2656,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C01": [
+      {
+        "end": 1965,
+        "start": 1922,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2550,
+        "start": 2491,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2672,
+        "start": 2638,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2826,
+        "start": 2752,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C02": [
+      {
+        "end": 1924,
+        "start": 1884,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2564,
+        "start": 2520,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2676,
+        "start": 2634,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2791,
+        "start": 2727,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C03": [
+      {
+        "end": 1898,
+        "start": 1855,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2604,
+        "start": 2574,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2722,
+        "start": 2664,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2486,
+        "start": 2437,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C04": [
+      {
+        "end": 1872,
+        "start": 1824,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2461,
+        "start": 2418,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2586,
+        "start": 2551,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2667,
+        "start": 2639,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2706,
+        "start": 2672,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C05": [
+      {
+        "end": 1864,
+        "start": 1825,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2453,
+        "start": 2415,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2555,
+        "start": 2513,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2644,
+        "start": 2616,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2678,
+        "start": 2648,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C06": [
+      {
+        "end": 1904,
+        "start": 1855,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2532,
+        "start": 2487,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2637,
+        "start": 2591,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2722,
+        "start": 2693,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2751,
+        "start": 2725,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C07": [
+      {
+        "end": 1852,
+        "start": 1803,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2415,
+        "start": 2374,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2520,
+        "start": 2482,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C08": [
+      {
+        "end": 1825,
+        "start": 1785,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2394,
+        "start": 2355,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2490,
+        "start": 2459,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C09": [
+      {
+        "end": 1778,
+        "start": 1738,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2296,
+        "start": 2256,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2381,
+        "start": 2340,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C10": [
+      {
+        "end": 1795,
+        "start": 1753,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2253,
+        "start": 2216,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2365,
+        "start": 2326,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C11": [
+      {
+        "end": 1934,
+        "start": 1891,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2538,
+        "start": 2499,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2654,
+        "start": 2611,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "C12": [
+      {
+        "end": 1937,
+        "start": 1896,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2539,
+        "start": 2504,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2645,
+        "start": 2612,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "D01": [
+      {
+        "end": 1990,
+        "start": 1940,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2600,
+        "start": 2541,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2720,
+        "start": 2676,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2836,
+        "start": 2800,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2872,
+        "start": 2836,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D02": [
+      {
+        "end": 1941,
+        "start": 1900,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2579,
+        "start": 2521,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2678,
+        "start": 2647,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2810,
+        "start": 2733,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D03": [
+      {
+        "end": 1852,
+        "start": 1797,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2418,
+        "start": 2382,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2462,
+        "start": 2434,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2552,
+        "start": 2520,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2585,
+        "start": 2557,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D04": [
+      {
+        "end": 1887,
+        "start": 1832,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2487,
+        "start": 2441,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2612,
+        "start": 2574,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2694,
+        "start": 2661,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2722,
+        "start": 2692,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D05": [
+      {
+        "end": 1839,
+        "start": 1797,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2439,
+        "start": 2392,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2527,
+        "start": 2485,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2613,
+        "start": 2584,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2639,
+        "start": 2612,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D06": [
+      {
+        "end": 1868,
+        "start": 1818,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2478,
+        "start": 2437,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2564,
+        "start": 2526,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2653,
+        "start": 2619,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2691,
+        "start": 2653,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D07": [
+      {
+        "end": 1819,
+        "start": 1781,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2373,
+        "start": 2332,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2464,
+        "start": 2419,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2561,
+        "start": 2533,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2597,
+        "start": 2570,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D08": [
+      {
+        "end": 1839,
+        "start": 1791,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2421,
+        "start": 2381,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2507,
+        "start": 2472,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "D09": [
+      {
+        "end": 1771,
+        "start": 1737,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2260,
+        "start": 2221,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2362,
+        "start": 2322,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "D10": [
+      {
+        "end": 1745,
+        "start": 1697,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2192,
+        "start": 2157,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2285,
+        "start": 2254,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "D11": [
+      {
+        "end": 1898,
+        "start": 1857,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2498,
+        "start": 2449,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2601,
+        "start": 2563,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "D12": [
+      {
+        "end": 1924,
+        "start": 1875,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2527,
+        "start": 2500,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2640,
+        "start": 2606,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E01": [
+      {
+        "end": 1963,
+        "start": 1909,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2537,
+        "start": 2484,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2671,
+        "start": 2624,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2808,
+        "start": 2742,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E02": [
+      {
+        "end": 1918,
+        "start": 1883,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2494,
+        "start": 2445,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2604,
+        "start": 2566,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2719,
+        "start": 2659,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E03": [
+      {
+        "end": 1915,
+        "start": 1876,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2505,
+        "start": 2447,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2586,
+        "start": 2546,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2764,
+        "start": 2684,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E04": [
+      {
+        "end": 1903,
+        "start": 1862,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2552,
+        "start": 2512,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2627,
+        "start": 2593,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2714,
+        "start": 2686,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2754,
+        "start": 2720,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E05": [
+      {
+        "end": 1880,
+        "start": 1830,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2494,
+        "start": 2454,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2598,
+        "start": 2548,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E06": [
+      {
+        "end": 1878,
+        "start": 1824,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2506,
+        "start": 2462,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2588,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2672,
+        "start": 2640,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2705,
+        "start": 2674,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E07": [
+      {
+        "end": 1841,
+        "start": 1798,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2460,
+        "start": 2417,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2526,
+        "start": 2493,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2607,
+        "start": 2591,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2621,
+        "start": 2608,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E08": [
+      {
+        "end": 1811,
+        "start": 1772,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2369,
+        "start": 2338,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2451,
+        "start": 2406,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E09": [
+      {
+        "end": 1859,
+        "start": 1814,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2384,
+        "start": 2342,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2490,
+        "start": 2446,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E10": [
+      {
+        "end": 1791,
+        "start": 1748,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2233,
+        "start": 2195,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2346,
+        "start": 2306,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E11": [
+      {
+        "end": 1912,
+        "start": 1870,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2526,
+        "start": 2482,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2627,
+        "start": 2593,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E12": [
+      {
+        "end": 1905,
+        "start": 1855,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2440,
+        "start": 2395,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2579,
+        "start": 2532,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "F01": [
+      {
+        "end": 1956,
+        "start": 1896,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2502,
+        "start": 2453,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2625,
+        "start": 2588,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2736,
+        "start": 2699,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2771,
+        "start": 2736,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F02": [
+      {
+        "end": 1907,
+        "start": 1863,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2505,
+        "start": 2453,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2616,
+        "start": 2588,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2703,
+        "start": 2671,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2742,
+        "start": 2703,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F03": [
+      {
+        "end": 1829,
+        "start": 1783,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2400,
+        "start": 2365,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2585,
+        "start": 2531,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F04": [
+      {
+        "end": 1903,
+        "start": 1859,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2571,
+        "start": 2533,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2641,
+        "start": 2610,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2724,
+        "start": 2690,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2757,
+        "start": 2730,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F05": [
+      {
+        "end": 1900,
+        "start": 1837,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2493,
+        "start": 2449,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2596,
+        "start": 2553,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2684,
+        "start": 2652,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2718,
+        "start": 2689,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F06": [
+      {
+        "end": 2505,
+        "start": 2466,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2577,
+        "start": 2541,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2696,
+        "start": 2634,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F07": [
+      {
+        "end": 1794,
+        "start": 1751,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2386,
+        "start": 2348,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2452,
+        "start": 2411,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2544,
+        "start": 2513,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2578,
+        "start": 2552,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F08": [
+      {
+        "end": 1855,
+        "start": 1798,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2457,
+        "start": 2422,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2517,
+        "start": 2484,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "F09": [
+      {
+        "end": 1782,
+        "start": 1733,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2260,
+        "start": 2222,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2346,
+        "start": 2312,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "F10": [
+      {
+        "end": 1804,
+        "start": 1758,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2253,
+        "start": 2208,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2356,
+        "start": 2315,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "F11": [
+      {
+        "end": 1916,
+        "start": 1863,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2534,
+        "start": 2487,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2643,
+        "start": 2590,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "F12": [
+      {
+        "end": 1953,
+        "start": 1897,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2488,
+        "start": 2449,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2640,
+        "start": 2594,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "G01": [
+      {
+        "end": 1963,
+        "start": 1916,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2555,
+        "start": 2508,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2680,
+        "start": 2644,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2776,
+        "start": 2751,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2817,
+        "start": 2782,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G02": [
+      {
+        "end": 1974,
+        "start": 1929,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2603,
+        "start": 2545,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2707,
+        "start": 2667,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2798,
+        "start": 2763,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2844,
+        "start": 2798,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G03": [
+      {
+        "end": 1904,
+        "start": 1857,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2563,
+        "start": 2510,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2632,
+        "start": 2601,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2720,
+        "start": 2687,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2758,
+        "start": 2724,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G04": [
+      {
+        "end": 1954,
+        "start": 1898,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2616,
+        "start": 2574,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2697,
+        "start": 2658,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2777,
+        "start": 2747,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2818,
+        "start": 2785,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G05": [
+      {
+        "end": 1914,
+        "start": 1865,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2512,
+        "start": 2461,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2617,
+        "start": 2575,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2716,
+        "start": 2687,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2757,
+        "start": 2722,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G06": [
+      {
+        "end": 1882,
+        "start": 1839,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2501,
+        "start": 2448,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2583,
+        "start": 2535,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2670,
+        "start": 2639,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2701,
+        "start": 2680,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G07": [
+      {
+        "end": 1821,
+        "start": 1768,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2389,
+        "start": 2354,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2464,
+        "start": 2422,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2552,
+        "start": 2526,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2596,
+        "start": 2566,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G08": [
+      {
+        "end": 1850,
+        "start": 1797,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2396,
+        "start": 2365,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2473,
+        "start": 2437,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "G09": [
+      {
+        "end": 1784,
+        "start": 1739,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2253,
+        "start": 2222,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2349,
+        "start": 2306,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "G10": [
+      {
+        "end": 2261,
+        "start": 2243,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2360,
+        "start": 2344,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "G11": [
+      {
+        "end": 1929,
+        "start": 1876,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2567,
+        "start": 2522,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2660,
+        "start": 2619,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "G12": [
+      {
+        "end": 1900,
+        "start": 1857,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2411,
+        "start": 2375,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2563,
+        "start": 2520,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H01": [
+      {
+        "end": 1990,
+        "start": 1932,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2592,
+        "start": 2540,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2713,
+        "start": 2671,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2807,
+        "start": 2772,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2848,
+        "start": 2810,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H02": [
+      {
+        "end": 2009,
+        "start": 1962,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2630,
+        "start": 2579,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2750,
+        "start": 2705,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2848,
+        "start": 2811,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2885,
+        "start": 2846,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H03": [
+      {
+        "end": 1892,
+        "start": 1845,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2492,
+        "start": 2447,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2579,
+        "start": 2543,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2665,
+        "start": 2637,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2709,
+        "start": 2673,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H04": [
+      {
+        "end": 1897,
+        "start": 1854,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2606,
+        "start": 2568,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2692,
+        "start": 2661,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2724,
+        "start": 2697,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2495,
+        "start": 2460,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H05": [
+      {
+        "end": 1930,
+        "start": 1882,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2460,
+        "start": 2409,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2601,
+        "start": 2551,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2713,
+        "start": 2685,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2762,
+        "start": 2730,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H06": [
+      {
+        "end": 1901,
+        "start": 1862,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2514,
+        "start": 2473,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2594,
+        "start": 2555,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2689,
+        "start": 2660,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2738,
+        "start": 2711,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H07": [
+      {
+        "end": 1859,
+        "start": 1822,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2384,
+        "start": 2352,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2442,
+        "start": 2407,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H08": [
+      {
+        "end": 1799,
+        "start": 1757,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2296,
+        "start": 2263,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2354,
+        "start": 2326,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H09": [
+      {
+        "end": 1817,
+        "start": 1770,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2303,
+        "start": 2268,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2392,
+        "start": 2362,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H10": [
+      {
+        "end": 1757,
+        "start": 1713,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2076,
+        "start": 2048,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2168,
+        "start": 2137,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H11": [
+      {
+        "end": 2129,
+        "start": 2081,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2700,
+        "start": 2676,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2783,
+        "start": 2752,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "H12": [
+      {
+        "end": 1971,
+        "start": 1924,
+        "instant": false,
+        "timeserieslabels": [
+          "primer peak"
+        ]
+      },
+      {
+        "end": 2487,
+        "start": 2451,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2625,
+        "start": 2604,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "id": 241,
+    "annotator": 1,
+    "annotation_id": 174,
+    "created_at": "2023-08-25T13:02:30.265868Z",
+    "updated_at": "2023-10-31T08:15:22.071700Z",
+    "lead_time": 153450.70800000004
+  },
+  {
+    "A01": [
+      {
+        "end": 2362,
+        "start": 2310,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2503,
+        "start": 2462,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2647,
+        "start": 2590,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A02": [
+      {
+        "end": 2365,
+        "start": 2303,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2499,
+        "start": 2451,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2641,
+        "start": 2578,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A03": [
+      {
+        "end": 2500,
+        "start": 2436,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2603,
+        "start": 2562,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2742,
+        "start": 2674,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A04": [
+      {
+        "end": 2420,
+        "start": 2365,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2522,
+        "start": 2481,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2656,
+        "start": 2584,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A05": [
+      {
+        "end": 2452,
+        "start": 2407,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2592,
+        "start": 2550,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2747,
+        "start": 2706,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2802,
+        "start": 2757,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A06": [
+      {
+        "end": 2305,
+        "start": 2260,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2420,
+        "start": 2376,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2561,
+        "start": 2525,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2595,
+        "start": 2566,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A07": [
+      {
+        "end": 2293,
+        "start": 2242,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2407,
+        "start": 2357,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2591,
+        "start": 2505,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A08": [
+      {
+        "end": 2231,
+        "start": 2183,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2355,
+        "start": 2308,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2514,
+        "start": 2463,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2573,
+        "start": 2530,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A09": [
+      {
+        "end": 2197,
+        "start": 2159,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2285,
+        "start": 2237,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2439,
+        "start": 2372,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2512,
+        "start": 2447,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A10": [
+      {
+        "end": 2152,
+        "start": 2106,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2215,
+        "start": 2176,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2352,
+        "start": 2313,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2421,
+        "start": 2381,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A11": [
+      {
+        "end": 2418,
+        "start": 2367,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2552,
+        "start": 2501,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2705,
+        "start": 2665,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2763,
+        "start": 2719,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "A12": [
+      {
+        "end": 2383,
+        "start": 2335,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2514,
+        "start": 2468,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2660,
+        "start": 2625,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2709,
+        "start": 2665,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B01": [
+      {
+        "end": 2376,
+        "start": 2319,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2515,
+        "start": 2472,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2635,
+        "start": 2607,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2665,
+        "start": 2634,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B02": [
+      {
+        "end": 2342,
+        "start": 2285,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2461,
+        "start": 2423,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2583,
+        "start": 2534,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B03": [
+      {
+        "end": 2511,
+        "start": 2446,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2609,
+        "start": 2570,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2715,
+        "start": 2679,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2750,
+        "start": 2715,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B04": [
+      {
+        "end": 2467,
+        "start": 2396,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2556,
+        "start": 2513,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2647,
+        "start": 2615,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2677,
+        "start": 2646,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B05": [
+      {
+        "end": 2348,
+        "start": 2287,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2475,
+        "start": 2434,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2595,
+        "start": 2562,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2633,
+        "start": 2602,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B06": [
+      {
+        "end": 2320,
+        "start": 2262,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2428,
+        "start": 2386,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2499,
+        "start": 2467,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2573,
+        "start": 2537,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B07": [
+      {
+        "end": 2368,
+        "start": 2294,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2462,
+        "start": 2420,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2591,
+        "start": 2557,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2676,
+        "start": 2641,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B08": [
+      {
+        "end": 2314,
+        "start": 2248,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2424,
+        "start": 2381,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2549,
+        "start": 2515,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2589,
+        "start": 2559,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B09": [
+      {
+        "end": 2176,
+        "start": 2127,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2251,
+        "start": 2214,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2403,
+        "start": 2364,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2472,
+        "start": 2436,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B10": [
+      {
+        "end": 2167,
+        "start": 2119,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2243,
+        "start": 2205,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2401,
+        "start": 2363,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2474,
+        "start": 2436,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B11": [
+      {
+        "end": 2451,
+        "start": 2392,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2579,
+        "start": 2533,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2728,
+        "start": 2691,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2776,
+        "start": 2742,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "B12": [
+      {
+        "end": 2415,
+        "start": 2351,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2537,
+        "start": 2492,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2674,
+        "start": 2636,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2719,
+        "start": 2681,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C01": [
+      {
+        "end": 2348,
+        "start": 2289,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2480,
+        "start": 2436,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2632,
+        "start": 2562,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C02": [
+      {
+        "end": 2401,
+        "start": 2350,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2523,
+        "start": 2490,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2617,
+        "start": 2569,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C03": [
+      {
+        "end": 2517,
+        "start": 2461,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2609,
+        "start": 2568,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2708,
+        "start": 2673,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2743,
+        "start": 2707,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C04": [
+      {
+        "end": 2521,
+        "start": 2451,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2605,
+        "start": 2562,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2686,
+        "start": 2658,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2719,
+        "start": 2682,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C05": [
+      {
+        "end": 2351,
+        "start": 2311,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2458,
+        "start": 2417,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2578,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2619,
+        "start": 2580,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C06": [
+      {
+        "end": 2419,
+        "start": 2360,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2524,
+        "start": 2469,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2637,
+        "start": 2597,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2677,
+        "start": 2637,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C07": [
+      {
+        "end": 2326,
+        "start": 2267,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2417,
+        "start": 2373,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2531,
+        "start": 2496,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2578,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C08": [
+      {
+        "end": 2315,
+        "start": 2252,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2420,
+        "start": 2363,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2537,
+        "start": 2488,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2583,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C09": [
+      {
+        "end": 2223,
+        "start": 2146,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2292,
+        "start": 2239,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2413,
+        "start": 2371,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2468,
+        "start": 2429,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C10": [
+      {
+        "end": 2185,
+        "start": 2120,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2260,
+        "start": 2204,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2414,
+        "start": 2372,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2498,
+        "start": 2459,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C11": [
+      {
+        "end": 2420,
+        "start": 2357,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2538,
+        "start": 2492,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2684,
+        "start": 2647,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2730,
+        "start": 2689,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "C12": [
+      {
+        "end": 2426,
+        "start": 2349,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2537,
+        "start": 2490,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2670,
+        "start": 2635,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2715,
+        "start": 2680,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D01": [
+      {
+        "end": 2376,
+        "start": 2328,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2507,
+        "start": 2465,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2628,
+        "start": 2597,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2665,
+        "start": 2628,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D02": [
+      {
+        "end": 2455,
+        "start": 2399,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2568,
+        "start": 2530,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2690,
+        "start": 2619,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D03": [
+      {
+        "end": 2502,
+        "start": 2438,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2591,
+        "start": 2543,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2686,
+        "start": 2637,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2733,
+        "start": 2686,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D04": [
+      {
+        "end": 2511,
+        "start": 2456,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2591,
+        "start": 2552,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2713,
+        "start": 2633,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D05": [
+      {
+        "end": 2323,
+        "start": 2279,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2424,
+        "start": 2388,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2528,
+        "start": 2488,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2572,
+        "start": 2528,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D06": [
+      {
+        "end": 2395,
+        "start": 2340,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2495,
+        "start": 2459,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2601,
+        "start": 2557,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2638,
+        "start": 2601,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D07": [
+      {
+        "end": 2373,
+        "start": 2323,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2466,
+        "start": 2426,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2583,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2626,
+        "start": 2589,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D08": [
+      {
+        "end": 2330,
+        "start": 2283,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2418,
+        "start": 2382,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2486,
+        "start": 2449,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2521,
+        "start": 2490,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D09": [
+      {
+        "end": 2204,
+        "start": 2166,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2285,
+        "start": 2250,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2425,
+        "start": 2391,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2484,
+        "start": 2445,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D10": [
+      {
+        "end": 2196,
+        "start": 2155,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2278,
+        "start": 2239,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2418,
+        "start": 2382,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2476,
+        "start": 2436,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D11": [
+      {
+        "end": 2368,
+        "start": 2305,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2482,
+        "start": 2435,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2608,
+        "start": 2570,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2657,
+        "start": 2613,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "D12": [
+      {
+        "end": 2358,
+        "start": 2306,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2480,
+        "start": 2435,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2619,
+        "start": 2581,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2658,
+        "start": 2624,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E01": [
+      {
+        "end": 2366,
+        "start": 2325,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2501,
+        "start": 2452,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2643,
+        "start": 2583,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E02": [
+      {
+        "end": 2449,
+        "start": 2408,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2583,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2700,
+        "start": 2651,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E03": [
+      {
+        "end": 2512,
+        "start": 2452,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2612,
+        "start": 2563,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2745,
+        "start": 2671,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E04": [
+      {
+        "end": 2583,
+        "start": 2524,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2659,
+        "start": 2623,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2733,
+        "start": 2704,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2769,
+        "start": 2735,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E05": [
+      {
+        "end": 2411,
+        "start": 2367,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2510,
+        "start": 2462,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2614,
+        "start": 2577,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2649,
+        "start": 2616,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E06": [
+      {
+        "end": 2442,
+        "start": 2393,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2522,
+        "start": 2486,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2613,
+        "start": 2579,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2651,
+        "start": 2616,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E07": [
+      {
+        "end": 2427,
+        "start": 2379,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2495,
+        "start": 2456,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2585,
+        "start": 2546,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2626,
+        "start": 2590,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E08": [
+      {
+        "end": 2347,
+        "start": 2303,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2442,
+        "start": 2396,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2547,
+        "start": 2513,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2587,
+        "start": 2556,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E09": [
+      {
+        "end": 2351,
+        "start": 2309,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2498,
+        "start": 2462,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2560,
+        "start": 2521,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2259,
+        "start": 2215,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E10": [
+      {
+        "end": 2173,
+        "start": 2132,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2254,
+        "start": 2224,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2419,
+        "start": 2384,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2497,
+        "start": 2459,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "E11": [
+      {
+        "end": 2647,
+        "start": 2604,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2689,
+        "start": 2643,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2389,
+        "start": 2342,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2515,
+        "start": 2466,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      }
+    ],
+    "E12": [
+      {
+        "end": 2288,
+        "start": 2245,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2423,
+        "start": 2377,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2608,
+        "start": 2566,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2658,
+        "start": 2612,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F01": [
+      {
+        "end": 2348,
+        "start": 2301,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2473,
+        "start": 2430,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2598,
+        "start": 2565,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2635,
+        "start": 2596,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F02": [
+      {
+        "end": 2344,
+        "start": 2292,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2466,
+        "start": 2428,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2565,
+        "start": 2506,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F03": [
+      {
+        "end": 2432,
+        "start": 2378,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2515,
+        "start": 2477,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2601,
+        "start": 2563,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2630,
+        "start": 2599,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F04": [
+      {
+        "end": 2549,
+        "start": 2502,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2617,
+        "start": 2579,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2689,
+        "start": 2656,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2720,
+        "start": 2686,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F05": [
+      {
+        "end": 2393,
+        "start": 2346,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2504,
+        "start": 2464,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2615,
+        "start": 2572,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2661,
+        "start": 2617,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F06": [
+      {
+        "end": 2401,
+        "start": 2356,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2484,
+        "start": 2446,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2568,
+        "start": 2534,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2601,
+        "start": 2568,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F07": [
+      {
+        "end": 2357,
+        "start": 2315,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2407,
+        "start": 2376,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2505,
+        "start": 2467,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2542,
+        "start": 2504,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F08": [
+      {
+        "end": 2418,
+        "start": 2380,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2474,
+        "start": 2442,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2558,
+        "start": 2521,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2594,
+        "start": 2557,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F09": [
+      {
+        "end": 2213,
+        "start": 2174,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2298,
+        "start": 2257,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2434,
+        "start": 2390,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2490,
+        "start": 2448,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F10": [
+      {
+        "end": 2173,
+        "start": 2139,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2258,
+        "start": 2225,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2419,
+        "start": 2385,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2483,
+        "start": 2447,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F11": [
+      {
+        "end": 2404,
+        "start": 2348,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2519,
+        "start": 2475,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2651,
+        "start": 2602,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2706,
+        "start": 2653,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "F12": [
+      {
+        "end": 2323,
+        "start": 2269,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2448,
+        "start": 2389,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2667,
+        "start": 2618,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2728,
+        "start": 2689,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G01": [
+      {
+        "end": 2444,
+        "start": 2368,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2589,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2716,
+        "start": 2681,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2749,
+        "start": 2717,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G02": [
+      {
+        "end": 2451,
+        "start": 2404,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2569,
+        "start": 2535,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2712,
+        "start": 2636,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G03": [
+      {
+        "end": 2552,
+        "start": 2489,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2718,
+        "start": 2682,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2752,
+        "start": 2725,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2836,
+        "start": 2804,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G04": [
+      {
+        "end": 2593,
+        "start": 2544,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2683,
+        "start": 2648,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2735,
+        "start": 2703,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2807,
+        "start": 2774,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G05": [
+      {
+        "end": 2385,
+        "start": 2325,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2501,
+        "start": 2464,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2624,
+        "start": 2588,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2663,
+        "start": 2630,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G06": [
+      {
+        "end": 2400,
+        "start": 2349,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2475,
+        "start": 2439,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2575,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2611,
+        "start": 2579,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G07": [
+      {
+        "end": 2375,
+        "start": 2332,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2443,
+        "start": 2401,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2529,
+        "start": 2496,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2573,
+        "start": 2538,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G08": [
+      {
+        "end": 2371,
+        "start": 2325,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2431,
+        "start": 2395,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2517,
+        "start": 2482,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2553,
+        "start": 2518,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G09": [
+      {
+        "end": 2165,
+        "start": 2115,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2239,
+        "start": 2204,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2379,
+        "start": 2339,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2436,
+        "start": 2388,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G10": [
+      {
+        "end": 2196,
+        "start": 2148,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2285,
+        "start": 2247,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2430,
+        "start": 2401,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2507,
+        "start": 2463,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G11": [
+      {
+        "end": 2441,
+        "start": 2383,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2540,
+        "start": 2494,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2655,
+        "start": 2615,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2702,
+        "start": 2660,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "G12": [
+      {
+        "end": 2292,
+        "start": 2247,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2417,
+        "start": 2373,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2634,
+        "start": 2584,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2695,
+        "start": 2653,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H01": [
+      {
+        "end": 2419,
+        "start": 2368,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2561,
+        "start": 2510,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2679,
+        "start": 2651,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2711,
+        "start": 2677,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H02": [
+      {
+        "end": 2506,
+        "start": 2456,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2646,
+        "start": 2605,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2779,
+        "start": 2744,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2815,
+        "start": 2778,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H03": [
+      {
+        "end": 2537,
+        "start": 2472,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2650,
+        "start": 2611,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2741,
+        "start": 2705,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2772,
+        "start": 2744,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H04": [
+      {
+        "end": 2569,
+        "start": 2512,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2634,
+        "start": 2601,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2715,
+        "start": 2683,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2751,
+        "start": 2718,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H05": [
+      {
+        "end": 2284,
+        "start": 2235,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2404,
+        "start": 2360,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2582,
+        "start": 2542,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2634,
+        "start": 2598,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H06": [
+      {
+        "end": 2413,
+        "start": 2363,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2493,
+        "start": 2455,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2593,
+        "start": 2559,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2637,
+        "start": 2603,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H07": [
+      {
+        "end": 2397,
+        "start": 2354,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2468,
+        "start": 2431,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2542,
+        "start": 2509,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2584,
+        "start": 2546,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H08": [
+      {
+        "end": 2398,
+        "start": 2351,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2466,
+        "start": 2421,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2544,
+        "start": 2512,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2589,
+        "start": 2554,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H09": [
+      {
+        "end": 2217,
+        "start": 2171,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2298,
+        "start": 2260,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2435,
+        "start": 2394,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2491,
+        "start": 2455,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H10": [
+      {
+        "end": 2203,
+        "start": 2153,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2282,
+        "start": 2245,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2441,
+        "start": 2402,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2519,
+        "start": 2480,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H11": [
+      {
+        "end": 2576,
+        "start": 2527,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2664,
+        "start": 2626,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2778,
+        "start": 2743,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2831,
+        "start": 2793,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "H12": [
+      {
+        "end": 2284,
+        "start": 2233,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2407,
+        "start": 2347,
+        "instant": false,
+        "timeserieslabels": [
+          "homoduplex peak"
+        ]
+      },
+      {
+        "end": 2611,
+        "start": 2558,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      },
+      {
+        "end": 2683,
+        "start": 2635,
+        "instant": false,
+        "timeserieslabels": [
+          "heteroduplex peak"
+        ]
+      }
+    ],
+    "id": 366,
+    "annotator": 1,
+    "annotation_id": 262,
+    "created_at": "2023-11-02T15:45:11.932945Z",
+    "updated_at": "2023-11-06T13:34:07.020332Z",
+    "lead_time": 339437.52599999995
+  }
+]
