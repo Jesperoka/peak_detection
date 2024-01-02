@@ -3,18 +3,18 @@ This is a signle-file imlpementation of the PrecTime architecture for timeseries
 The implementation is designed to be copy-pastable into a Google Colab Notebook.
 """
 import os
+import json
 import numpy as np
 import torch as T 
 import torch.nn.functional as F
 import torch.utils.data as D
 from typing import Callable, List
 
-# Dataset 
+
 class TimeSeriesDataset(D.Dataset):
-    def __init__(self, data_folder, labels):
+    def __init__(self, data_folder):
         self.data_folder = data_folder
-        self.labels = labels
-        self.samples = os.listdir(data_folder)
+        self.samples = [file for file in os.listdir(data_folder) if file.endswith('.npy') and not file.endswith('_labels.npy')]
 
     def __len__(self):
         return len(self.samples)
@@ -22,37 +22,23 @@ class TimeSeriesDataset(D.Dataset):
     def __getitem__(self, idx):
         sample_file = self.samples[idx]
         sample_path = os.path.join(self.data_folder, sample_file)
-        sample_data = T.tensor(self.parse_csv(sample_path)) 
-        sample_label = T.tensor(self.labels[sample_file.replace('.csv', '')])  # Get corresponding label
+        sample_data = np.load(sample_path)
+        sample_data = T.tensor(sample_data, dtype=T.float32)
+
+        label_file = sample_file.replace('.npy', '_labels.npy')
+        label_path = os.path.join(self.data_folder, label_file)
+        sample_label = np.load(label_path)
+        sample_label = T.tensor(sample_label, dtype=T.long)
+
         return sample_data, sample_label
 
-    @staticmethod
-    def parse_csv(file_path):
-        with open(file_path) as file:
-            data = list(csv.reader(file))
-        return data
-
 # Using the DataLoader
-def create_dataloader(data_folder, labels, batch_size):
-    dataset = TimeSeriesDataset(data_folder, labels)
-    dataloader = D.DataLoader(dataset, batch_size=batch_size, shuffle=True)
+def create_dataloader(data_folder, batch_size=32, shuffle=True):
+    dataset = TimeSeriesDataset(data_folder)
+    dataloader = D.DataLoader(dataset, batch_size=batch_size, shuffle=shuffle)
     return dataloader
 
-# Example Usage
-json_filename = 'your_json_file.json'
-csv_filename = 'your_csv_file.csv'
-download_folder = 'downloaded_data'
-
-json_data = parse_json(json_filename)
-download_labeled_data(csv_filename, json_data, download_folder)
-
-# Assuming labels are extracted from json_data
-labels = {}  # Populate this with the labels extracted from json_data
-
-dataloader = create_dataloader(download_folder, labels)
-
-
-
+# TODO: split into time-windows
 def split(L: int) -> np.ndarray:
     pass
 

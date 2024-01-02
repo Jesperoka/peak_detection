@@ -1,90 +1,76 @@
+import os
 import json
 import requests
 import csv
-
-def parse_label_json(filename):
-    with open(filename, 'r') as file:
-        data = json.load(file)
-    return data
+import numpy as np
 
 def get_channel_data_columns(url):
     response = requests.get(url)
     lines = response.text.splitlines()
     reader = csv.reader(lines)
-    next(reader, None) 
-    data = [[float(item) for item in row[1:5]] for row in reader]  # Process only Channel1 to Channel4
-    return data
+    next(reader, None)  # skip header
 
+    channel1, channel2, channel3, channel4 = [], [], [], []
 
-# TODO: rewamp this function
-def generate_dense_labels(samples, num_timepoints):
+    for row in reader:
+        channel1.append(float(row[1]))
+        channel2.append(float(row[2]))
+        channel3.append(float(row[3]))
+        channel4.append(float(row[4]))
+
+    return [channel1, channel2, channel3, channel4]
+
+def generate_dense_labels(segments, num_timepoints):
     labels = {'homoduplex peak': 1, 'heteroduplex peak': 2, 'baseline': 0}
-    dense_labels = {}
+    label_array = [labels['baseline']] * num_timepoints  
+    for segment in segments:
+        start, end = segment['start'], segment['end']
+        label_name = segment['timeserieslabels'][0]  
+        label_array[start:end] = [labels[label_name]] * (end - start)
+    return label_array
 
-    def is_labeled_entry(entry):
-        return not isinstance(entry, str)
+def save_data(sample_data, label_data, sample_name, output_folder):
+    os.makedirs(output_folder, exist_ok=True)
+    
+    sample_path = os.path.join(output_folder, f"{sample_name}.npy")
+    np.save(sample_path, np.array(sample_data))
 
-    for sample, segments in samples.items():
-        if is_labeled_entry(segments):
-            label_array = [labels['baseline']] * num_timepoints  # Initialize with baseline
-            for segment in segments:
-                start, end = segment['start'], segment['end']
-                label_name = segment['timeserieslabels'][0]  # Assuming one label per segment
-                label_array[start:end] = [labels[label_name]] * (end - start)
-            dense_labels[sample] = label_array
-    return dense_labels
+    label_path = os.path.join(output_folder, f"{sample_name}_labels.npy")
+    np.save(label_path, np.array(label_data))
 
 
-def gather_data(unprocessed_label_file: str, unprocessed_value_file: str):
-    def is_labeled_entry(entry):
-        return not isinstance(entry, str)
-
-    # Load both files
-    with open(unprocessed_label_file, mode="r") as file:
-        label_json = json.load(file) 
-    with open(unprocessed_value_file, mode="r") as file:
-        value_urls = csv.reader(file) 
-
-    next(value_urls)
-
+def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output_folder: str):
     sample_length = 4000  
     sample_count = 0
-    for run, row in zip(label_json, url_csv):
-        # TODO: iterate through each row of the url csv file, 
-        # which corresponds to one run (one nested JSON) in the label_json file,
-        # which is 96 items
 
-        # TODO: each run of the label file has 96 items, each with some labels defined by endpoints
+    def is_labeled_entry(entry):
+        return not isinstance(entry, str)
 
-        # TODO: each of the 96 items in one item in the label_json (and in one row of the url csv),
-        # has 4 relevant columns of the actual data, and all four columns should be associated to the
-        # same dense generated label
+    with open(unprocessed_label_file, mode="r") as label_file, open(unprocessed_value_file, mode="r") as value_file:
+        label_json = json.load(label_file) 
+        value_urls = csv.reader(value_file) 
+        next(value_urls)
 
-        for well_label, data_url in zip(run, row):
-            if not is_labeled_entry(well_label): continue
+        for run, row in zip(label_json, value_urls):
+            for well_label, data_url in zip(run, row):
+                if not is_labeled_entry(run[well_label]): continue
 
-            dense_label =  
-            channels = get_channel_data_columns(data_url)
+                dense_label = generate_dense_labels(run[well_label], sample_length)
+                channels = get_channel_data_columns(data_url)
 
-            for channel in channels:
-                # TODO: save channel as a sample with a numbered name
-                # TODO: save dense label with a correspondingly numbered name
-                # (every channel in a single well in a single run has the same label)
+                for channel in channels:
+                    sample_name = f"sample_{sample_count}"
+                    print(channel)
+                    print(dense_label)
+                    input("wait")
+                    save_data(channel, dense_label, sample_name, output_folder)
+                    sample_count += 1
 
-                sample_count += 1
 
-
-# Run script to parse 
 if __name__ == "__main__":
     unprocessed_label_file = 'data/labels.json'
     unprocessed_value_file = 'data/values.csv'
+    output_folder = 'processed_data'
 
-    gather_data(unprocessed_label_file, unprocessed_value_file)
-
-            
-
-         
-
-
-
+    gather_data(unprocessed_label_file, unprocessed_value_file, output_folder)
 
