@@ -3,6 +3,8 @@ import json
 import requests
 import csv
 import numpy as np
+import matplotlib.pyplot as plt 
+import matplotlib.patches as mpatches
 
 def get_channel_data_columns(url):
     response = requests.get(url)
@@ -21,7 +23,7 @@ def get_channel_data_columns(url):
     return [channel1, channel2, channel3, channel4]
 
 def generate_dense_labels(segments, num_timepoints):
-    labels = {'homoduplex peak': 1, 'heteroduplex peak': 2, 'baseline': 0}
+    labels = {"baseline": 0, "homoduplex peak": 1, "heteroduplex peak": 2, "primer peak": 3}
     label_array = [labels['baseline']] * num_timepoints  
     for segment in segments:
         start, end = segment['start'], segment['end']
@@ -44,7 +46,7 @@ def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output
     sample_count = 0
 
     def is_labeled_entry(entry):
-        return not isinstance(entry, str)
+        return isinstance(entry, list)
 
     with open(unprocessed_label_file, mode="r") as label_file, open(unprocessed_value_file, mode="r") as value_file:
         label_json = json.load(label_file) 
@@ -60,11 +62,42 @@ def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output
 
                 for channel in channels:
                     sample_name = f"sample_{sample_count}"
-                    print(channel)
-                    print(dense_label)
-                    input("wait")
                     save_data(channel, dense_label, sample_name, output_folder)
                     sample_count += 1
+
+
+def plot_sample(data_folder: str, sample_num: int):
+    sample_path = os.path.join(data_folder, f"sample_{sample_num}.npy")
+    label_path = os.path.join(data_folder, f"sample_{sample_num}_labels.npy")
+    sample_data = np.load(sample_path)
+    labels = np.load(label_path)
+
+    plt.figure(figsize=(12, 6))
+    plt.plot(sample_data, label='Data')
+
+    label_colors = {1: 'lightgreen', 2: 'lightblue', 3: 'lightcoral'}
+    label_names = {1: 'Homoduplex peak', 2: 'Heteroduplex peak', 3: 'Primer peak'}
+
+    current_label = labels[0]
+    start_index = 0
+    for i, label in enumerate(labels):
+        if label != current_label:
+            if current_label in label_colors:  
+                plt.axvspan(start_index, i, color=label_colors[current_label], alpha=0.3, lw=0)
+
+            start_index = i
+            current_label = label
+
+    if current_label in label_colors: 
+        plt.axvspan(start_index, len(labels), color=label_colors[current_label], alpha=0.3, lw=0)
+
+    legend_patches = [mpatches.Patch(color=color, label=label_names[label], alpha=0.3) for label, color in label_colors.items()]
+    plt.legend(handles=legend_patches + [mpatches.Patch(color='tab:blue', label='Data')])
+
+    plt.title(f'Sample {sample_num}')
+    plt.xlabel('Time')
+    plt.ylabel('Amplitude')
+    plt.show()
 
 
 if __name__ == "__main__":
@@ -72,5 +105,12 @@ if __name__ == "__main__":
     unprocessed_value_file = 'data/values.csv'
     output_folder = 'processed_data'
 
-    gather_data(unprocessed_label_file, unprocessed_value_file, output_folder)
+    answer = str(input("Process data? y/n (Y/N): "))
+    if answer.lower() == "y":
+        gather_data(unprocessed_label_file, unprocessed_value_file, output_folder)
+
+    answer = str(input("Plot a sample? y/n (Y/N): "))
+    if answer.lower() == "y":
+        sample_num = int(input("Which one? (integer): "))
+        plot_sample(output_folder, sample_num)
 
