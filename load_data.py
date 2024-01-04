@@ -6,6 +6,8 @@ import numpy as np
 import matplotlib.pyplot as plt 
 import matplotlib.patches as mpatches
 
+import config 
+
 def get_channel_data_columns(url):
     response = requests.get(url)
     lines = response.text.splitlines()
@@ -42,7 +44,7 @@ def save_data(sample_data, label_data, sample_name, output_folder):
 
 
 def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output_folder: str):
-    sample_length = 4000  
+    sample_length = config.SAMPLE_LENGTH 
     sample_count = 0
 
     def is_labeled_entry(entry):
@@ -62,7 +64,7 @@ def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output
 
                 for channel in channels:
                     sample_name = f"sample_{sample_count}"
-                    save_data(channel, dense_label, sample_name, output_folder)
+                    save_data(channel[0:sample_length], dense_label, sample_name, output_folder)
                     sample_count += 1
 
 
@@ -71,6 +73,9 @@ def plot_sample(data_folder: str, sample_num: int):
     label_path = os.path.join(data_folder, f"sample_{sample_num}_labels.npy")
     sample_data = np.load(sample_path)
     labels = np.load(label_path)
+
+    print(sample_data.shape)
+    print(labels.shape)
 
     plt.figure(figsize=(12, 6))
     plt.plot(sample_data, label='Data')
