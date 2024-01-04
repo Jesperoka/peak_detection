@@ -87,7 +87,6 @@ class ContextDetectionStage(T.nn.Module):
 
 
 # Prediction Refinement Stage
-# TODO: revert back to using Lazy layers
 class PredictionRefinementStage(T.nn.Module):
     def __init__(self, input_features: int, window_size: int, num_classes: int): 
         super(PredictionRefinementStage, self).__init__()
