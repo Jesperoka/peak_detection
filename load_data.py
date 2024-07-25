@@ -6,7 +6,7 @@ import numpy as np
 import matplotlib.pyplot as plt 
 import matplotlib.patches as mpatches
 
-import config 
+from config import Config
 
 def get_channel_data_columns(url):
     response = requests.get(url)
@@ -44,7 +44,7 @@ def save_data(sample_data, label_data, sample_name, output_folder):
 
 
 def gather_data(unprocessed_label_file: str, unprocessed_value_file: str, output_folder: str):
-    sample_length = config.SAMPLE_LENGTH 
+    sample_length = Config.SAMPLE_LENGTH 
     sample_count = 0
 
     def is_labeled_entry(entry):
