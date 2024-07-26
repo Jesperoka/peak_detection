@@ -16,6 +16,9 @@ from config import Config
 import pdb
 
 
+# TODO: parameterize everything and implement hyperparameter optimization
+
+
 # Feature Extraction Stage
 class FeatureExtractionStage(T.nn.Module):
     def __init__(self, window_size: int, device: T.device):
@@ -36,8 +39,6 @@ class FeatureExtractionStage(T.nn.Module):
         self.to(self.device)
 
     def forward(self, X):
-        # pdb.set_trace()
-
         _X_1 = F.relu(self.low_dilation_conv_1(X), inplace=False)
         _X_2 = F.relu(self.high_dilation_conv_1(X), inplace=False)
         
@@ -49,9 +50,6 @@ class FeatureExtractionStage(T.nn.Module):
     
         _X_1 = F.relu(self.low_dilation_conv_2(_X_1), inplace=False)
         _X_2 = F.relu(self.high_dilation_conv_2(_X_2), inplace=False)
-
-        _X_1 = F.max_pool1d(_X_1, 2)
-        _X_2 = F.max_pool1d(_X_2, 2)
 
         _X_1 = F.relu(self.low_dilation_conv_3(_X_1), inplace=False)
         _X_2 = F.relu(self.high_dilation_conv_3(_X_2), inplace=False)
@@ -77,15 +75,13 @@ class ContextDetectionStage(T.nn.Module):
         super(ContextDetectionStage, self).__init__()
         self.input_features = input_features
 
-        self.lstm_1 = T.nn.LSTM(input_features, 100, 2, bidirectional=True, batch_first=True)
-        # self.lstm_2 = T.nn.LSTM(2*input_features, 200, 2, bidirectional=True, batch_first=True)
+        self.lstm = T.nn.LSTM(input_features, 100, 2, bidirectional=True, batch_first=True)
 
         self.device = device
         self.to(self.device)
 
     def forward(self, F_all):
-        # pdb.set_trace()
-        D, _ = self.lstm_1(F_all)
+        D, _ = self.lstm(F_all)
         return D
 
     def output_feature_size(self):
@@ -98,27 +94,25 @@ class PredictionRefinementStage(T.nn.Module):
     def __init__(self, input_features: int, window_size: int, num_classes: int, device: T.device): 
         super(PredictionRefinementStage, self).__init__()
         
-        self.conv_1 = T.nn.LazyConv1d(128, 5, stride=1, dilation=1, padding=2)
-        self.conv_2 = T.nn.LazyConv1d(128, 5, stride=1, dilation=1, padding=2)
-        self.dense = T.nn.LazyLinear(num_classes*window_size)
+        self.conv_1 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.conv_2 = T.nn.LazyConv1d(64, 3, stride=1, dilation=1, padding=1)
+        self.dense = T.nn.LazyLinear(num_classes)
 
         self.to(device)
 
     def forward(self, D_i, U_i):
-        # pdb.set_trace()
-        # Z_i = F.interpolate(D_i.unsqueeze(-1), size=(*D_i.shape[1:], U_i.shape[-1])) 
         D_i_upsampled = D_i.unsqueeze(-1).repeat_interleave(U_i.shape[-1], dim=-1)
         Z_i = T.cat([D_i_upsampled, U_i], dim=1)
 
         Z_i = F.relu(self.conv_1(Z_i), inplace=False)
-        Z_i = F.interpolate(Z_i, scale_factor=2) 
+        Z_i = F.interpolate(Z_i, scale_factor=2, mode="nearest") 
         Z_i = F.relu(self.conv_2(Z_i), inplace=False)
         Z_i = F.dropout(Z_i, p=0.5, inplace=False)
 
-        Z_i = T.flatten(Z_i, start_dim=1)
-        Y = self.dense(Z_i)
+        Z_i = Z_i.permute(0, 2, 1)
+        Y_final = self.dense(Z_i)
         
-        return Y
+        return Y_final
 
 
 # PrecTime Dense Timeseries Segmentation Architecture
@@ -140,9 +134,10 @@ class PrecTime(T.nn.Module):
         self.context_detection = ContextDetectionStage(feature_extraction.output_feature_size(), self.device)
 
         prediction_refinement = PredictionRefinementStage(self.context_detection.output_feature_size(), self.window_size, self.num_classes, self.device)
-        self.vectorized_prediction_refinement = T.vmap(prediction_refinement.forward, in_dims=1, out_dims=1, randomness="same") # inplace "different" randomness not supported by vmap (used in linear layer initialization)
+        self.vectorized_prediction_refinement = T.vmap(prediction_refinement.forward, in_dims=(1, 1), out_dims=1, randomness="same") # inplace "different" randomness not supported by vmap (used in linear layer initialization)
 
-        self.dense = T.nn.Linear(2*100, self.num_classes) # the 2x comes from bidirectional LSTMs
+        self.dense_1 = T.nn.Linear(2*100, self.num_classes) # the 2x comes from bidirectional LSTMs
+        # self.dense_2 = T.nn.Linear( , self.num_classes)
 
         self.checkpoint_file = str(checkpoint_file)
         self.optimizer = T.optim.Adam(self.parameters(), lr=learning_rate, weight_decay=weight_decay) # type: ignore[attr-defined]
@@ -152,25 +147,23 @@ class PrecTime(T.nn.Module):
 
     # "windows" refers to time-windows
     def forward(self, X): 
-        # pdb.set_trace()
-
         X_windows = X.unfold(dimension=1, size=self.window_size, step=self.window_size).unsqueeze(-2)
         F_windows, U_windows = self.vectorized_feature_extraction(X_windows)
 
         D_windows = self.context_detection(F_windows)
 
-        Y_intermediate = self.dense(D_windows)
+        Y_intermediate = self.dense_1(D_windows)
         Y_intermediate = Y_intermediate.repeat_interleave(self.window_size, dim=1)
-        Y_intermediate = Y_intermediate.reshape(Y_intermediate.shape[0], self.num_classes, self.sample_length)
+        Y_intermediate = Y_intermediate.permute(0, 2, 1)
 
         Y_final = self.vectorized_prediction_refinement(D_windows, U_windows)
-        Y_final = Y_final.reshape(Y_final.shape[0], self.num_classes, self.sample_length)
+        Y_final = Y_final.reshape(Y_final.shape[0], Y_final.shape[1]*Y_final.shape[2], Y_final.shape[3])
+        Y_final = Y_final.permute(0, 2, 1)
         
         return Y_final, Y_intermediate
 
-    def predict(self, Y_unprocessed: T.Tensor, dim, numpy: bool=False):
-        pdb.set_trace() # TODO: dim softmax
-        result = T.argmax(F.log_softmax(Y_unprocessed, dim=TODO), dim=dim)
+    def predict(self, Y_unprocessed: T.Tensor, dim: int=1, numpy: bool=False):
+        result = T.argmax(F.log_softmax(Y_unprocessed, dim=dim), dim=dim)
         return result.numpy(force=True) if numpy else result
     
     def register_grad_clip_hooks(self):
@@ -241,8 +234,8 @@ def train(
         num_epochs: int,
         stop_early: Callable[[List, int], bool],
         data_folder: str,
-        loss_1_weight: float = 1.0,
-        loss_2_weight: float = 100.0,
+        loss_1_weight: float = 0.5,
+        loss_2_weight: float = 2.0,
         shuffle: bool = True,
         loss_function: T.nn.Module = T.nn.CrossEntropyLoss(),
         ) -> tuple[Result, PrecTime]:
@@ -286,7 +279,7 @@ if __name__ == "__main__":
     learning_rate = 3e-4
     weight_decay = 0.001
     batch_size = 128 
-    num_epochs = 400
+    num_epochs = 200 
 
     name = str(input("checkpoint filename: "))
 
@@ -319,18 +312,15 @@ if __name__ == "__main__":
     plt.show()
 
     print("\nInference: \n")
-    _dataset = TimeSeriesDataset(Config.DATA_FOLDER)
-    data, label = _dataset[0]
+    dataset = TimeSeriesDataset(Config.DATA_FOLDER)
+    data, label = dataset[0]
 
     y_final, y_intermediate = model.forward(data.unsqueeze(0).to(model.device))
     y_final = model.predict(y_final, dim=1, numpy=True)
     y_intermediate = model.predict(y_intermediate, dim=1, numpy=True)
 
-    print(y_final.shape)
-    print(y_intermediate.shape)
-
-    plt.plot(y_final.T, label="Y final", alpha=0.7)
-    plt.plot(y_intermediate.T, label="Y intermediate", alpha=0.5)
-    plt.plot(label, label="Ground truth", alpha=0.3)
+    plt.plot(y_intermediate.T, label="Y intermediate", alpha=0.5, linewidth=3.0)
+    plt.plot(y_final.T, label="Y final", alpha=0.5, linewidth=3.0)
+    plt.plot(label, label="Ground truth", alpha=0.3, linewidth=3.0)
     plt.legend()
     plt.show()
