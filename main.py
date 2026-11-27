@@ -2,230 +2,328 @@
 This is a signle-file imlpementation of the PrecTime architecture for timeseries segmentation.
 The implementation parts are designed to be mostly copy-pastable into a Google Colab Notebook.
 """
+import json
 import os
-import numpy as np
-import torch as T 
-import torch.nn.functional as F
-import torch.utils.data as D
-import matplotlib.pyplot as plt
-from typing import Callable, List
+import time
+from typing import Callable, Dict, List, Optional
+
+import matplotlib.pyplot as pyplot
+import numpy
+import torch
+import torch.nn.functional as functional
+import torch.utils.data as data_utilities
 from torchinfo import summary
 from tqdm import tqdm
+
 from config import Config
 
-import pdb
+CLASS_NAMES = ["baseline", "homoduplex peak", "heteroduplex peak", "primer peak"]
+SPLIT_SEED = 0
+DATALOADER_WORKERS = min(4, os.cpu_count() or 1)
+
+assert len(CLASS_NAMES) == Config.NUM_CLASSES
 
 
-# TODO: parameterize everything and implement hyperparameter optimization
-
-
-# Feature Extraction Stage
-class FeatureExtractionStage(T.nn.Module):
-    def __init__(self, window_size: int, device: T.device):
+class FeatureExtractionStage(torch.nn.Module):
+    def __init__(self, window_size: int, device: torch.device):
         super(FeatureExtractionStage, self).__init__()
-        self.window_size = window_size 
+        self.window_size = window_size
 
-        self.low_dilation_conv_1 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1) 
-        self.low_dilation_conv_2 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
-        self.low_dilation_conv_3 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
-        self.low_dilation_conv_4 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.low_dilation_conv_1 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.low_dilation_conv_2 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.low_dilation_conv_3 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.low_dilation_conv_4 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
 
-        self.high_dilation_conv_1 = T.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
-        self.high_dilation_conv_2 = T.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
-        self.high_dilation_conv_3 = T.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
-        self.high_dilation_conv_4 = T.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
+        self.high_dilation_conv_1 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
+        self.high_dilation_conv_2 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
+        self.high_dilation_conv_3 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
+        self.high_dilation_conv_4 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=4, padding=4)
 
         self.device = device
         self.to(self.device)
 
-    def forward(self, X):
-        _X_1 = F.relu(self.low_dilation_conv_1(X), inplace=False)
-        _X_2 = F.relu(self.high_dilation_conv_1(X), inplace=False)
-        
-        _X_1 = F.max_pool1d(_X_1, 2)
-        _X_2 = F.max_pool1d(_X_2, 2)
+    def forward(self, windows: torch.Tensor):
+        low_dilation_features = functional.relu(self.low_dilation_conv_1(windows), inplace=False)
+        high_dilation_features = functional.relu(self.high_dilation_conv_1(windows), inplace=False)
 
-        _X_1 = F.dropout(_X_1, p=0.5, inplace=False)
-        _X_2 = F.dropout(_X_2, p=0.5, inplace=False)
-    
-        _X_1 = F.relu(self.low_dilation_conv_2(_X_1), inplace=False)
-        _X_2 = F.relu(self.high_dilation_conv_2(_X_2), inplace=False)
+        low_dilation_features = functional.max_pool1d(low_dilation_features, 2)
+        high_dilation_features = functional.max_pool1d(high_dilation_features, 2)
 
-        _X_1 = F.relu(self.low_dilation_conv_3(_X_1), inplace=False)
-        _X_2 = F.relu(self.high_dilation_conv_3(_X_2), inplace=False)
-        
-        _X_1 = F.relu(self.low_dilation_conv_4(_X_1), inplace=False)
-        _X_2 = F.relu(self.high_dilation_conv_4(_X_2), inplace=False)
+        low_dilation_features = functional.dropout(low_dilation_features, p=0.5, training=self.training)
+        high_dilation_features = functional.dropout(high_dilation_features, p=0.5, training=self.training)
 
+        low_dilation_features = functional.relu(self.low_dilation_conv_2(low_dilation_features), inplace=False)
+        high_dilation_features = functional.relu(self.high_dilation_conv_2(high_dilation_features), inplace=False)
 
-        U_i = T.cat([_X_1,_X_2], dim=1)
-        F_i = T.flatten(U_i, start_dim=1)
+        low_dilation_features = functional.relu(self.low_dilation_conv_3(low_dilation_features), inplace=False)
+        high_dilation_features = functional.relu(self.high_dilation_conv_3(high_dilation_features), inplace=False)
 
-        return F_i, U_i
+        low_dilation_features = functional.relu(self.low_dilation_conv_4(low_dilation_features), inplace=False)
+        high_dilation_features = functional.relu(self.high_dilation_conv_4(high_dilation_features), inplace=False)
+
+        unflattened_features = torch.cat([low_dilation_features, high_dilation_features], dim=1)
+        flattened_features = torch.flatten(unflattened_features, start_dim=1)
+
+        return flattened_features, unflattened_features
 
     def output_feature_size(self):
-        with T.no_grad():
-            return self.forward(T.zeros(1, 1, self.window_size, device=self.device))[0].shape[-1]
+        with torch.no_grad():
+            return self.forward(torch.zeros(1, 1, self.window_size, device=self.device))[0].shape[-1]
 
 
-
-# Context Detection Stage
-class ContextDetectionStage(T.nn.Module):
-    def __init__(self, input_features: int, device: T.device):
+class ContextDetectionStage(torch.nn.Module):
+    def __init__(self, input_features: int, device: torch.device):
         super(ContextDetectionStage, self).__init__()
         self.input_features = input_features
 
-        self.lstm = T.nn.LSTM(input_features, 100, 2, bidirectional=True, batch_first=True)
+        self.lstm = torch.nn.LSTM(input_features, 100, 2, bidirectional=True, batch_first=True)
 
         self.device = device
         self.to(self.device)
 
-    def forward(self, F_all):
-        D, _ = self.lstm(F_all)
-        return D
+    def forward(self, window_features: torch.Tensor):
+        context, _ = self.lstm(window_features)
+        return context
 
     def output_feature_size(self):
-        with T.no_grad():
-            return self.forward(T.zeros(1, 1, self.input_features, device=self.device)).shape[-1]
+        with torch.no_grad():
+            return self.forward(torch.zeros(1, 1, self.input_features, device=self.device)).shape[-1]
 
 
-# Prediction Refinement Stage
-class PredictionRefinementStage(T.nn.Module):
-    def __init__(self, input_features: int, window_size: int, num_classes: int, device: T.device): 
+class PredictionRefinementStage(torch.nn.Module):
+    def __init__(self, input_features: int, window_size: int, num_classes: int, device: torch.device):
         super(PredictionRefinementStage, self).__init__()
-        
-        self.conv_1 = T.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
-        self.conv_2 = T.nn.LazyConv1d(64, 3, stride=1, dilation=1, padding=1)
-        self.dense = T.nn.LazyLinear(num_classes)
+        self.input_features = input_features
+        self.window_size = window_size
+
+        self.conv_1 = torch.nn.LazyConv1d(128, 3, stride=1, dilation=1, padding=1)
+        self.conv_2 = torch.nn.LazyConv1d(64, 3, stride=1, dilation=1, padding=1)
+        self.dense = torch.nn.LazyLinear(num_classes)
 
         self.to(device)
 
-    def forward(self, D_i, U_i):
-        D_i_upsampled = D_i.unsqueeze(-1).repeat_interleave(U_i.shape[-1], dim=-1)
-        Z_i = T.cat([D_i_upsampled, U_i], dim=1)
+    def forward(self, context_features: torch.Tensor, unflattened_features: torch.Tensor):
+        upsampled_context = context_features.unsqueeze(-1).repeat_interleave(
+            unflattened_features.shape[-1], dim=-1
+        )
+        refined_features = torch.cat([upsampled_context, unflattened_features], dim=1)
 
-        Z_i = F.relu(self.conv_1(Z_i), inplace=False)
-        Z_i = F.interpolate(Z_i, scale_factor=2, mode="nearest") 
-        Z_i = F.relu(self.conv_2(Z_i), inplace=False)
-        Z_i = F.dropout(Z_i, p=0.5, inplace=False)
+        refined_features = functional.relu(self.conv_1(refined_features), inplace=False)
+        refined_features = functional.interpolate(refined_features, size=self.window_size, mode="nearest")
+        refined_features = functional.relu(self.conv_2(refined_features), inplace=False)
+        refined_features = functional.dropout(refined_features, p=0.5, training=self.training)
 
-        Z_i = Z_i.permute(0, 2, 1)
-        Y_final = self.dense(Z_i)
-        
-        return Y_final
+        refined_features = refined_features.permute(0, 2, 1)
+        return self.dense(refined_features)
 
 
-# PrecTime Dense Timeseries Segmentation Architecture
-class PrecTime(T.nn.Module):
-    def __init__(self, sample_length: int, num_classes: int, num_windows: int,  
-                 learning_rate: float, weight_decay: float, checkpoint_file: str, device: T.device):
+class PrecTime(torch.nn.Module):
+    def __init__(self, sample_length: int, num_classes: int, num_windows: int,
+                 learning_rate: float, weight_decay: float, checkpoint_file: str, device: torch.device):
         super(PrecTime, self).__init__()
         self.device = device
 
         self.sample_length = int(sample_length)
         self.num_classes = int(num_classes)
         self.num_windows = int(num_windows)
+        assert self.sample_length % self.num_windows == 0
         self.window_size = self.sample_length // self.num_windows
-        
-        # First and last stages are vectorized over the window dimension
-        feature_extraction = FeatureExtractionStage(self.window_size, device)
-        self.vectorized_feature_extraction = T.vmap(feature_extraction.forward, in_dims=1, out_dims=1, randomness="different")
 
-        self.context_detection = ContextDetectionStage(feature_extraction.output_feature_size(), self.device)
+        self.feature_extraction = FeatureExtractionStage(self.window_size, device)
+        self.context_detection = ContextDetectionStage(self.feature_extraction.output_feature_size(), self.device)
+        self.prediction_refinement = PredictionRefinementStage(
+            self.context_detection.output_feature_size(), self.window_size, self.num_classes, self.device
+        )
 
-        prediction_refinement = PredictionRefinementStage(self.context_detection.output_feature_size(), self.window_size, self.num_classes, self.device)
-        self.vectorized_prediction_refinement = T.vmap(prediction_refinement.forward, in_dims=(1, 1), out_dims=1, randomness="same") # inplace "different" randomness not supported by vmap (used in linear layer initialization)
-
-        self.dense_1 = T.nn.Linear(2*100, self.num_classes) # the 2x comes from bidirectional LSTMs
-        # self.dense_2 = T.nn.Linear( , self.num_classes)
+        self.dense_1 = torch.nn.Linear(self.context_detection.output_feature_size(), self.num_classes)
 
         self.checkpoint_file = str(checkpoint_file)
-        self.optimizer = T.optim.Adam(self.parameters(), lr=learning_rate, weight_decay=weight_decay) # type: ignore[attr-defined]
 
         self.to(self.device)
+        with torch.no_grad():
+            self.forward(torch.zeros(1, self.sample_length, device=self.device))
+
+        self.optimizer = torch.optim.AdamW(self.parameters(), lr=learning_rate, weight_decay=weight_decay)
+
         self.register_grad_clip_hooks()
 
-    # "windows" refers to time-windows
-    def forward(self, X): 
-        X_windows = X.unfold(dimension=1, size=self.window_size, step=self.window_size).unsqueeze(-2)
-        F_windows, U_windows = self.vectorized_feature_extraction(X_windows)
+    def forward(self, samples: torch.Tensor):
+        batch_size = samples.shape[0]
 
-        D_windows = self.context_detection(F_windows)
+        windows = samples.unfold(dimension=1, size=self.window_size, step=self.window_size)
+        window_count = windows.shape[1]
+        windows_as_batch = windows.reshape(batch_size * window_count, 1, self.window_size)
 
-        Y_intermediate = self.dense_1(D_windows)
-        Y_intermediate = Y_intermediate.repeat_interleave(self.window_size, dim=1)
-        Y_intermediate = Y_intermediate.permute(0, 2, 1)
+        flattened_features, unflattened_features = self.feature_extraction(windows_as_batch)
+        window_features = flattened_features.reshape(batch_size, window_count, -1)
 
-        Y_final = self.vectorized_prediction_refinement(D_windows, U_windows)
-        Y_final = Y_final.reshape(Y_final.shape[0], Y_final.shape[1]*Y_final.shape[2], Y_final.shape[3])
-        Y_final = Y_final.permute(0, 2, 1)
-        
-        return Y_final, Y_intermediate
+        context = self.context_detection(window_features)
 
-    def predict(self, Y_unprocessed: T.Tensor, dim: int=1, numpy: bool=False):
-        result = T.argmax(F.log_softmax(Y_unprocessed, dim=dim), dim=dim)
-        return result.numpy(force=True) if numpy else result
-    
+        intermediate_logits = self.dense_1(context)
+        intermediate_logits = intermediate_logits.repeat_interleave(self.window_size, dim=1)
+        intermediate_logits = intermediate_logits.permute(0, 2, 1)
+
+        final_logits = self.prediction_refinement(
+            context.reshape(batch_size * window_count, -1), unflattened_features
+        )
+        final_logits = final_logits.reshape(batch_size, window_count * self.window_size, -1)
+        final_logits = final_logits.permute(0, 2, 1)
+
+        return final_logits, intermediate_logits
+
+    def predict(self, unprocessed_logits: torch.Tensor, dim: int = 1, as_numpy: bool = False):
+        result = torch.argmax(functional.log_softmax(unprocessed_logits, dim=dim), dim=dim)
+
+        return result.numpy(force=True) if as_numpy else result
+
     def register_grad_clip_hooks(self):
-        for p in self.parameters():
-            p.register_hook(lambda grad: T.clamp(grad, -1.0, 1.0))
+        for parameter in self.parameters():
+            parameter.register_hook(lambda gradient: torch.clamp(gradient, -1.0, 1.0))
 
     def save_checkpoint(self):
-        T.save(self.state_dict(), self.checkpoint_file)
+        os.makedirs(os.path.dirname(self.checkpoint_file) or ".", exist_ok=True)
+        torch.save(self.state_dict(), self.checkpoint_file)
 
     def load_checkpoint(self):
-        self.load_state_dict(T.load(self.checkpoint_file))
-    
+        self.load_state_dict(torch.load(self.checkpoint_file, map_location=self.device, weights_only=True))
 
-# Training Loop Implementation
-class TimeSeriesDataset(D.Dataset):
-    def __init__(self, data_folder):
+
+class ExportedPipeline(torch.nn.Module):
+    def __init__(self, model: PrecTime):
+        super(ExportedPipeline, self).__init__()
+        self.model = model
+
+    def forward(self, raw_samples: torch.Tensor):
+        sample_mean = raw_samples.mean(dim=1, keepdim=True)
+        sample_standard_deviation = raw_samples.std(dim=1, keepdim=True)
+        normalized_samples = (raw_samples - sample_mean) / (sample_standard_deviation + 1e-8)
+        final_logits, _ = self.model(normalized_samples)
+
+        return torch.argmax(final_logits, dim=1)
+
+
+class TimeSeriesDataset(data_utilities.Dataset):
+    def __init__(self, data_folder: str):
         self.data_folder = data_folder
-        self.samples = [file for file in os.listdir(data_folder) if file.endswith('.npy') and not file.endswith('_labels.npy')]
+        self.samples = sorted(
+            file for file in os.listdir(data_folder) if file.endswith(".npy") and not file.endswith("_labels.npy")
+        )
 
     def __len__(self):
         return len(self.samples)
 
-    def __getitem__(self, idx):
-        sample_file = self.samples[idx]
+    def __getitem__(self, index: int):
+        sample_file = self.samples[index]
         sample_path = os.path.join(self.data_folder, sample_file)
-        sample_data = np.load(sample_path)
-        
-        # Convert to tensor and standardize (z-score normalization)
-        sample_data = T.tensor(sample_data, dtype=T.float32)
-        sample_mean = T.mean(sample_data, dim=0) 
-        sample_std = T.std(sample_data, dim=0) 
-        sample_data = (sample_data - sample_mean) / (sample_std + 1e-8) 
 
-        label_file = sample_file.replace('.npy', '_labels.npy')
+        raw_data = torch.from_numpy(numpy.load(sample_path)).float()
+        sample_mean = torch.mean(raw_data, dim=0)
+        sample_standard_deviation = torch.std(raw_data, dim=0)
+        sample_data = (raw_data - sample_mean) / (sample_standard_deviation + 1e-8)
+
+        label_file = sample_file.replace(".npy", "_labels.npy")
         label_path = os.path.join(self.data_folder, label_file)
-        sample_label = np.load(label_path)
-        sample_label = T.tensor(sample_label, dtype=T.long)
+        sample_label = torch.from_numpy(numpy.load(label_path)).long()
 
         return sample_data, sample_label
 
+
 class Result():
-    loss_1: T.FloatTensor
-    loss_2: T.FloatTensor
-    loss_1_history: List[np.ndarray]
-    loss_2_history: List[np.ndarray]
-
-    DEBUG_shape_intermediate: List[T.Size] = []
-    DEBUG_Y_intermediate: List[np.ndarray] = []
-
-    def __init__(self, loss_1_history=[], loss_2_history=[]):
-        self.loss_1_history = loss_1_history
-        self.loss_2_history = loss_2_history
-
-    def append(self):
-        self.loss_1_history.append(self.loss_1.numpy(force=True))
-        self.loss_2_history.append(self.loss_2.numpy(force=True))
+    def __init__(self):
+        self.train_loss_1_history: List[float] = []
+        self.train_loss_2_history: List[float] = []
+        self.validation_loss_1_history: List[float] = []
+        self.validation_loss_2_history: List[float] = []
+        self.best_epoch = 0
 
 
 def stop_early(loss_history: List, patience: int) -> bool:
-    # TODO: return true if loss history has not improved
-    # in the past "patience" iterations
     return False
+
+
+def timestamp(device: torch.device) -> float:
+    return 0.0
+
+    if device.type == "cuda":
+        torch.cuda.synchronize(device)
+
+    return time.perf_counter()
+
+
+def print_timings(timings: Dict[str, float], step_count: int):
+    total_seconds = sum(timings.values())
+    print(f"\nTiming over {step_count} steps ({total_seconds:.2f} s total):")
+    for name, seconds in timings.items():
+        print(f"  {name:<10} {seconds:8.2f} s  {100.0 * seconds / total_seconds:5.1f} %  {1000.0 * seconds / step_count:8.2f} ms/step")
+
+
+def build_dataloader(dataset: data_utilities.Dataset, batch_size: int, shuffle: bool) -> data_utilities.DataLoader:
+    return data_utilities.DataLoader(
+        dataset,
+        batch_size=batch_size,
+        shuffle=shuffle,
+        num_workers=DATALOADER_WORKERS,
+        pin_memory=True,
+        persistent_workers=True,
+    )
+
+
+def split_dataset(dataset: TimeSeriesDataset):
+    total_count = len(dataset)
+    train_count = int(Config.TRAIN_FRACTION * total_count)
+    validation_count = int(Config.VALIDATE_FRACTION * total_count)
+    test_count = total_count - train_count - validation_count
+    return data_utilities.random_split(
+        dataset,
+        [train_count, validation_count, test_count],
+        generator=torch.Generator().manual_seed(SPLIT_SEED),
+    )
+
+
+def evaluate(model: PrecTime, dataloader: data_utilities.DataLoader, loss_function: torch.nn.Module) -> tuple[float, float, float]:
+    model.eval()
+    total_loss_1 = 0.0
+    total_loss_2 = 0.0
+    correct_count = 0
+    timestep_count = 0
+
+    with torch.no_grad(), torch.autocast(device_type=model.device.type, dtype=torch.bfloat16):
+        for sample_batch, label_batch in dataloader:
+            samples = sample_batch.to(model.device, non_blocking=True)
+            labels = label_batch.to(model.device, non_blocking=True)
+
+            final_logits, intermediate_logits = model.forward(samples)
+
+            total_loss_1 += loss_function(intermediate_logits, labels).detach() * samples.shape[0]
+            total_loss_2 += loss_function(final_logits, labels).detach() * samples.shape[0]
+            correct_count += (final_logits.argmax(dim=1) == labels).sum()
+            timestep_count += labels.numel()
+
+    sample_count = len(dataloader.dataset)
+
+    return float(total_loss_1) / sample_count, float(total_loss_2) / sample_count, float(correct_count) / timestep_count
+
+
+def create_live_plot():
+    pyplot.ion()
+    figure, axes = pyplot.subplots(2, 1, sharex=True)
+    return axes
+
+
+def update_live_plot(axes, result: Result):
+    histories = [
+        ("intermediate loss", result.train_loss_1_history, result.validation_loss_1_history),
+        ("final loss", result.train_loss_2_history, result.validation_loss_2_history),
+    ]
+    for axis, (title, train_history, validation_history) in zip(axes, histories):
+        axis.clear()
+        axis.plot(train_history, label="train")
+        if validation_history:
+            axis.plot(validation_history, label="validation")
+        axis.set_title(title)
+        axis.legend()
+    axes[-1].set_xlabel("epoch")
+    pyplot.pause(0.001)
 
 
 def train(
@@ -233,94 +331,209 @@ def train(
         batch_size: int,
         num_epochs: int,
         stop_early: Callable[[List, int], bool],
-        data_folder: str,
+        train_dataset: data_utilities.Dataset,
+        validation_dataset: Optional[data_utilities.Dataset] = None,
         loss_1_weight: float = 0.5,
         loss_2_weight: float = 2.0,
         shuffle: bool = True,
-        loss_function: T.nn.Module = T.nn.CrossEntropyLoss(),
+        loss_function: torch.nn.Module = torch.nn.CrossEntropyLoss(),
         ) -> tuple[Result, PrecTime]:
 
-    result = Result([], [])
+    result = Result()
+    timings = {"data_wait": 0.0, "transfer": 0.0, "forward": 0.0, "backward": 0.0, "optimizer": 0.0}
+    step_count = 0
+    best_validation_loss = float("inf")
 
-    dataset = TimeSeriesDataset(data_folder)
-    dataloader = D.DataLoader(dataset, batch_size=batch_size, shuffle=shuffle)
+    train_dataloader = build_dataloader(train_dataset, batch_size, shuffle)
+    validation_dataloader = None
+    if validation_dataset is not None:
+        validation_dataloader = build_dataloader(validation_dataset, batch_size, False)
 
-    DEBUG_i = 0
+    axes = create_live_plot()
+
     for epoch in tqdm(range(num_epochs)):
-        if stop_early(result.loss_2_history, 0): 
-            return result, model
+        if stop_early(result.validation_loss_2_history, 0):
+            break
 
-        for sample_batch, label_batch in dataloader:
-            sample_batch, label_batch = sample_batch.to(model.device), label_batch.to(model.device)
+        model.train()
+        epoch_loss_1 = 0.0
+        epoch_loss_2 = 0.0
 
-            Y_final, Y_intermediate = model.forward(sample_batch)
+        mark = timestamp(model.device)
+        for sample_batch, label_batch in train_dataloader:
+            after_data = timestamp(model.device)
+            timings["data_wait"] += after_data - mark
 
-            result.loss_1 = loss_function(Y_intermediate, label_batch)
-            result.loss_2 = loss_function(Y_final, label_batch)
+            samples = sample_batch.to(model.device, non_blocking=True)
+            labels = label_batch.to(model.device, non_blocking=True)
+            after_transfer = timestamp(model.device)
+            timings["transfer"] += after_transfer - after_data
+
+            with torch.autocast(device_type=model.device.type, dtype=torch.bfloat16):
+                final_logits, intermediate_logits = model.forward(samples)
+                loss_1 = loss_function(intermediate_logits, labels)
+                loss_2 = loss_function(final_logits, labels)
+                loss = loss_1_weight * loss_1 + loss_2_weight * loss_2
+            after_forward = timestamp(model.device)
+            timings["forward"] += after_forward - after_transfer
 
             model.zero_grad(set_to_none=True)
-            loss = loss_1_weight*result.loss_1 + loss_2_weight*result.loss_2
             loss.backward()
+            after_backward = timestamp(model.device)
+            timings["backward"] += after_backward - after_forward
+
             model.optimizer.step()
+            epoch_loss_1 += loss_1.detach() * samples.shape[0]
+            epoch_loss_2 += loss_2.detach() * samples.shape[0]
+            mark = timestamp(model.device)
+            timings["optimizer"] += mark - after_backward
 
-            result.append()
+            step_count += 1
 
-            if DEBUG_i % 50 == 0:
-                result.DEBUG_Y_intermediate.append(Y_intermediate.numpy(force=True))
-                result.DEBUG_shape_intermediate.append(Y_intermediate.shape)
+        result.train_loss_1_history.append(float(epoch_loss_1) / len(train_dataset))
+        result.train_loss_2_history.append(float(epoch_loss_2) / len(train_dataset))
 
-            DEBUG_i += 1
-        # TODO: do some logging if necessary
+        if validation_dataloader is not None:
+            validation_loss_1, validation_loss_2, _ = evaluate(model, validation_dataloader, loss_function)
+            result.validation_loss_1_history.append(validation_loss_1)
+            result.validation_loss_2_history.append(validation_loss_2)
 
-    model.save_checkpoint()
+            if validation_loss_2 < best_validation_loss:
+                best_validation_loss = validation_loss_2
+                result.best_epoch = epoch
+                model.save_checkpoint()
+
+        update_live_plot(axes, result)
+
+    print_timings(timings, step_count)
+
+    if validation_dataloader is None:
+        result.best_epoch = len(result.train_loss_2_history) - 1
+        model.save_checkpoint()
+    else:
+        model.load_checkpoint()
+
     return result, model
 
-if __name__ == "__main__":
-    learning_rate = 3e-4
-    weight_decay = 0.001
-    batch_size = 128 
-    num_epochs = 200 
 
-    name = str(input("checkpoint filename: "))
+def export_model(model: PrecTime, export_file: str):
+    os.makedirs(os.path.dirname(export_file) or ".", exist_ok=True)
 
-    model = PrecTime(
-            Config.SAMPLE_LENGTH,
-            Config.NUM_CLASSES, 
-            Config.NUM_TIME_WINDOWS, 
-            learning_rate, 
-            weight_decay, 
-            os.path.join("checkpoints", name),
-            Config.DEVICE)
+    model.eval()
+    model.to("cpu")
+    pipeline = ExportedPipeline(model)
+    pipeline.eval()
 
-    summary(model, input_size=(32, 3400))
+    with torch.no_grad():
+        traced_pipeline = torch.jit.trace(
+            pipeline,
+            torch.randn(2, model.sample_length),
+            check_inputs=[(torch.randn(3, model.sample_length),)],
+        )
 
+    model.to(model.device)
 
-    print("\nTraining: \n")
-    result, model = train(
-            model, 
-            batch_size, 
-            num_epochs, 
-            stop_early, 
-            Config.DATA_FOLDER,
-            loss_function=T.nn.CrossEntropyLoss(weight=T.tensor(Config.CLASS_WEIGHTS, device=model.device))
+    torch.jit.save(
+        traced_pipeline,
+        export_file,
+        _extra_files={
+            "sample_length": json.dumps(model.sample_length),
+            "class_names": json.dumps(CLASS_NAMES),
+        },
     )
 
-    fig, axs = plt.subplots(2, 1)
-    axs[0].plot(result.loss_1_history, label="intermediate loss")   # type: ignore[attr-defined]
-    axs[1].plot(result.loss_2_history, label="final loss")          # type: ignore[attr-defined]
-    plt.legend()
-    plt.show()
 
-    print("\nInference: \n")
+def create_model(checkpoint_file: str, learning_rate: float, weight_decay: float) -> PrecTime:
+    return PrecTime(
+        Config.SAMPLE_LENGTH,
+        Config.NUM_CLASSES,
+        Config.NUM_TIME_WINDOWS,
+        learning_rate,
+        weight_decay,
+        checkpoint_file,
+        Config.DEVICE,
+    )
+
+
+if __name__ == "__main__":
+    print(f"\ntorch.cuda.is_available(): {torch.cuda.is_available()}")
+    torch.backends.cudnn.benchmark = True
+
+    learning_rate = 3e-4
+    weight_decay = 0.001
+    batch_size = 128
+    num_epochs = 200
+
+    name = str(input("checkpoint filename: "))
+    checkpoint_file = os.path.join("checkpoints", name)
+    export_file = os.path.join("exports", f"{name}.pt")
+
     dataset = TimeSeriesDataset(Config.DATA_FOLDER)
-    data, label = dataset[0]
+    train_dataset, validation_dataset, test_dataset = split_dataset(dataset)
+    print(f"\nsamples: {len(train_dataset)} train, {len(validation_dataset)} validation, {len(test_dataset)} test")
 
-    y_final, y_intermediate = model.forward(data.unsqueeze(0).to(model.device))
-    y_final = model.predict(y_final, dim=1, numpy=True)
-    y_intermediate = model.predict(y_intermediate, dim=1, numpy=True)
+    model = create_model(checkpoint_file, learning_rate, weight_decay)
+    summary(model, input_size=(32, Config.SAMPLE_LENGTH))
 
-    plt.plot(y_intermediate.T, label="Y intermediate", alpha=0.5, linewidth=3.0)
-    plt.plot(y_final.T, label="Y final", alpha=0.5, linewidth=3.0)
-    plt.plot(label, label="Ground truth", alpha=0.3, linewidth=3.0)
-    plt.legend()
-    plt.show()
+    loss_function = torch.nn.CrossEntropyLoss(
+        weight=torch.tensor(Config.CLASS_WEIGHTS, dtype=torch.float32, device=model.device)
+    )
+
+    print("\nTraining: \n")
+    training_result, trained_model = train(
+        model,
+        batch_size,
+        num_epochs,
+        stop_early,
+        train_dataset,
+        validation_dataset,
+        loss_function=loss_function,
+    )
+    print(f"\nbest epoch: {training_result.best_epoch + 1}")
+
+    test_dataloader = build_dataloader(test_dataset, batch_size, False)
+    test_loss_1, test_loss_2, test_accuracy = evaluate(trained_model, test_dataloader, loss_function)
+    print(f"test intermediate loss: {test_loss_1:.4f}, test final loss: {test_loss_2:.4f}, test accuracy: {test_accuracy:.4f}")
+
+    export_model(trained_model, export_file)
+    print(f"exported model: {export_file}")
+
+    test_sample, test_label = test_dataset[0]
+
+    trained_model.eval()
+    with torch.no_grad():
+        final_logits, intermediate_logits = trained_model.forward(
+            test_sample.unsqueeze(0).to(trained_model.device)
+        )
+
+    final_prediction = trained_model.predict(final_logits, dim=1, as_numpy=True)
+    intermediate_prediction = trained_model.predict(intermediate_logits, dim=1, as_numpy=True)
+
+    pyplot.figure()
+    pyplot.plot(intermediate_prediction.T, label="Y intermediate", alpha=0.5, linewidth=3.0)
+    pyplot.plot(final_prediction.T, label="Y final", alpha=0.5, linewidth=3.0)
+    pyplot.plot(test_label, label="Ground truth", alpha=0.3, linewidth=3.0)
+    pyplot.title("Test sample")
+    pyplot.legend()
+
+    if Config.RETRAIN_ON_FULL_DATASET:
+        full_checkpoint_file = os.path.join("checkpoints", f"{name}_full")
+        full_export_file = os.path.join("exports", f"{name}_full.pt")
+
+        full_model = create_model(full_checkpoint_file, learning_rate, weight_decay)
+
+        print(f"\nRetraining on the full dataset for {training_result.best_epoch + 1} epochs: \n")
+        _, full_model = train(
+            full_model,
+            batch_size,
+            training_result.best_epoch + 1,
+            stop_early,
+            dataset,
+            loss_function=loss_function,
+        )
+
+        export_model(full_model, full_export_file)
+        print(f"exported model: {full_export_file}")
+
+    pyplot.ioff()
+    pyplot.show()
